@@ -1,0 +1,8 @@
+python exit=0
+oracle exit=0
+typecheck exit=0
+vitest exit=0
+build exit=0
+e2e exit=0
+verify-fixtures exit=0
+repeat-hash exit=0

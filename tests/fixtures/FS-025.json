@@ -1,0 +1,162 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-025",
+  "source_kind": "AI_GENERATED",
+  "title": "source rate UNKNOWN, 1h, target 23.976",
+  "declarations": {
+    "source_rate_hint": "UNKNOWN",
+    "timecode_mode_hint": "UNKNOWN",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "24000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "01:00:00:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "AMBIGUOUS",
+    "hypothesis_count": 7,
+    "hypothesis_ids": [
+      "24/1|NDF|HALF_OPEN",
+      "24000/1001|NDF|HALF_OPEN",
+      "25/1|NDF|HALF_OPEN",
+      "30000/1001|DF|HALF_OPEN",
+      "30000/1001|NDF|HALF_OPEN",
+      "60000/1001|DF|HALF_OPEN",
+      "60000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "24000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 86400,
+            "picture_frames": 86400,
+            "duration_seconds": "18018/5",
+            "cumulative_target_boundary": "86400/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 86400,
+        "total_duration_seconds": "18018/5",
+        "final_target_boundary": "86400/1"
+      },
+      "24/1|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 86400,
+            "picture_frames": 86400,
+            "duration_seconds": "3600/1",
+            "cumulative_target_boundary": "86400000/1001",
+            "off_grid": true
+          }
+        ],
+        "total_picture_frames": 86400,
+        "total_duration_seconds": "3600/1",
+        "final_target_boundary": "86400000/1001"
+      },
+      "25/1|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 90000,
+            "picture_frames": 90000,
+            "duration_seconds": "3600/1",
+            "cumulative_target_boundary": "86400000/1001",
+            "off_grid": true
+          }
+        ],
+        "total_picture_frames": 90000,
+        "total_duration_seconds": "3600/1",
+        "final_target_boundary": "86400000/1001"
+      },
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 107892,
+            "picture_frames": 107892,
+            "duration_seconds": "8999991/2500",
+            "cumulative_target_boundary": "431568/5",
+            "off_grid": true
+          }
+        ],
+        "total_picture_frames": 107892,
+        "total_duration_seconds": "8999991/2500",
+        "final_target_boundary": "431568/5"
+      },
+      "30000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 108000,
+            "picture_frames": 108000,
+            "duration_seconds": "18018/5",
+            "cumulative_target_boundary": "86400/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 108000,
+        "total_duration_seconds": "18018/5",
+        "final_target_boundary": "86400/1"
+      },
+      "60000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 215784,
+            "picture_frames": 215784,
+            "duration_seconds": "8999991/2500",
+            "cumulative_target_boundary": "431568/5",
+            "off_grid": true
+          }
+        ],
+        "total_picture_frames": 215784,
+        "total_duration_seconds": "8999991/2500",
+        "final_target_boundary": "431568/5"
+      },
+      "60000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 216000,
+            "picture_frames": 216000,
+            "duration_seconds": "18018/5",
+            "cumulative_target_boundary": "86400/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 216000,
+        "total_duration_seconds": "18018/5",
+        "final_target_boundary": "86400/1"
+      }
+    },
+    "shortest_witness": {
+      "prefix_segment_count": 1,
+      "segment_id": "C001",
+      "hypothesis_a": "24/1|NDF|HALF_OPEN",
+      "hypothesis_b": "24000/1001|NDF|HALF_OPEN",
+      "timeline_boundary_a": "86400000/1001",
+      "timeline_boundary_b": "86400/1",
+      "delta_target_frames": "86400/1001",
+      "first_different_picture_frame": 86313,
+      "subframe_boundary_divergence": false
+    },
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§7.1/§7.5: 7 hypotheses, results differ -> AMBIGUOUS; witness is the §6.3 example pair."
+}

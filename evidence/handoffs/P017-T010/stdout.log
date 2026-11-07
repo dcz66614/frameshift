@@ -1,0 +1,32 @@
+
+> frameshift-web@0.2.0-t010 typecheck
+> tsc -b --noEmit
+
+
+> frameshift-web@0.2.0-t010 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/home/hatch/workspace/p017-frameshift/web[39m
+
+ [32m✓[39m tests/smoke.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m tests/ui.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m15 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m 15:50:34
+[2m   Duration [22m 662ms[2m (transform 368ms, setup 0ms, import 438ms, tests 16ms, environment 0ms)[22m
+
+
+> frameshift-web@0.2.0-t010 build
+> tsc -b && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 38 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:  0.30 kB
+dist/assets/index-DmFhrijv.css    4.60 kB │ gzip:  1.47 kB
+dist/assets/index-P8cfK4rl.js   255.69 kB │ gzip: 79.91 kB
+✓ built in 1.82s

@@ -1,0 +1,4 @@
+test_witness: 0
+full_regression: 0
+oracle_crosscheck: 0
+verify_fixtures: 0

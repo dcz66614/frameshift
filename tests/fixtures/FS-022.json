@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-022",
+  "source_kind": "AI_GENERATED",
+  "title": "CLOSED single address",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "CLOSED",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:03:10",
+      "source_out": "00:00:03:10"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|NDF|CLOSED"
+    ],
+    "results": {
+      "30000/1001|NDF|CLOSED": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 100,
+            "source_out_picture_frame": 100,
+            "picture_frames": 1,
+            "duration_seconds": "1001/30000",
+            "cumulative_target_boundary": "1/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 1,
+        "total_duration_seconds": "1001/30000",
+        "final_target_boundary": "1/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§4.5: CLOSED with in==out is one address unit = 1 frame."
+}

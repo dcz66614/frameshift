@@ -1,0 +1,3 @@
+7b6bbd53519a48cf059461784cb81ee8fd8be1b62387e082881f9c78907291a0  src_py/frameshift/witness.py
+881d83c3199eded66fa03f7a13859f9fb59db879784a7a2806b4a7a1fa6cbdad  tests/python/test_witness.py
+e06cd4a990d9efebaf03c197e1a13179a22b461dd5a441247ed71e3951f5fbdd  evidence/handoffs/P017-T007/oracle-crosscheck.py

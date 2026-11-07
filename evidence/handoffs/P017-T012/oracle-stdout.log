@@ -1,0 +1,14 @@
+
+> frameshift-web@0.3.0-t011 test:oracle
+> vitest run --config vitest.oracle.config.ts
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/home/hatch/workspace/p017-frameshift/web[39m
+
+ [32m✓[39m oracle/fixturesOracle.test.ts [2m([22m[2m41 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m41 passed[39m[22m[90m (41)[39m
+[2m   Start at [22m 16:14:12
+[2m   Duration [22m 436ms[2m (transform 93ms, setup 0ms, import 116ms, tests 76ms, environment 0ms)[22m
+

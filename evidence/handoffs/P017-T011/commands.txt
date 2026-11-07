@@ -1,0 +1,16 @@
+# P017-T011 acceptance commands (run from /home/hatch/workspace/p017-frameshift;
+# web commands run from web/; all exit codes 0 — see exit_codes.txt).
+# 1. io tests
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_io*.py" -v
+# 2. full Python regression
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+# 3. web typecheck + vitest + build
+cd web && npm run typecheck && npm run test && npm run build
+# 4. Playwright export E2E (IMPLEMENTATION_PLAN §8.4 steps 8–9)
+cd web && npm run test:e2e -- --grep export
+# 5. independent export recomputation, 40/40 fixtures
+PYTHONPATH=src_py python3 evidence/handoffs/P017-T011/recompute-exports.py
+# 6. S0 fixture对照 (unchanged behaviour)
+PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle
+# 7. S0 determinism (unchanged behaviour)
+PYTHONPATH=src_py python3 -m frameshift repeat-hash --fixture-set tests/fixtures --runs 100

@@ -1,0 +1,45 @@
+
+> frameshift-web@0.3.0-t011 test:e2e
+> playwright test
+
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+
+Running 3 tests using 1 worker
+
+[WebServer] frameshift serve: 127.0.0.1 "GET / HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /assets/index-DmFhrijv.css HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /assets/index-DiiNMaeI.js HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/rates HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /favicon.ico HTTP/1.1" 404 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export?format=markdown HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+  ✓  1 tests/e2e/export.e2e.ts:34:3 › export › export JSON/Markdown/scenario, re-import and verify the hash (2.1s)
+[WebServer] frameshift serve: 127.0.0.1 "GET / HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /assets/index-DmFhrijv.css HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /assets/index-DiiNMaeI.js HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/rates HTTP/1.1" 200 -
+  ✓  2 tests/e2e/export.e2e.ts:143:3 › export › export invalid file import is rejected with a message (656ms)
+[WebServer] frameshift serve: 127.0.0.1 "GET / HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /assets/index-DiiNMaeI.js HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /assets/index-DmFhrijv.css HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "GET /api/rates HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export?format=markdown HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+[WebServer] frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+  ✓  3 tests/e2e/full-flow.e2e.ts:55:3 › full-flow › §8.4 ten steps: FS-025 AMBIGUOUS, witness, FS-031/032 continuity, export, re-import, zero external requests (1.3s)
+
+  3 passed (7.2s)

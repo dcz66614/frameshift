@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-011",
+  "source_kind": "AI_GENERATED",
+  "title": "59.94 DF pair one hour",
+  "declarations": {
+    "source_rate_hint": "60000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "60000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "01:00:00:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "60000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "60000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 215784,
+            "picture_frames": 215784,
+            "duration_seconds": "8999991/2500",
+            "cumulative_target_boundary": "215784/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 215784,
+        "total_duration_seconds": "8999991/2500",
+        "final_target_boundary": "215784/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "PROJECT_BOOK §7.3: label 107892 x 2 = 215,784 picture frames; same seconds as FS-010 (8999991/2500)."
+}

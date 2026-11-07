@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-020",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 CLOSED in=100 out=150",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "CLOSED",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:03:10",
+      "source_out": "00:00:05:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|NDF|CLOSED"
+    ],
+    "results": {
+      "30000/1001|NDF|CLOSED": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 100,
+            "source_out_picture_frame": 150,
+            "picture_frames": 51,
+            "duration_seconds": "17017/10000",
+            "cumulative_target_boundary": "51/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 51,
+        "total_duration_seconds": "17017/10000",
+        "final_target_boundary": "51/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§7.4: CLOSED 51 address units = 51 frames; 51*1001/30000=17017/10000 s."
+}

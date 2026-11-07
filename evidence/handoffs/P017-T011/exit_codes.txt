@@ -1,0 +1,7 @@
+cmd1 test_io (PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_io*.py" -v): 0
+cmd2 full python regression (PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v): 0
+cmd3 web typecheck + vitest + build (cd web && npm run typecheck && npm run test && npm run build): 0
+cmd4 playwright export e2e (cd web && npm run test:e2e -- --grep export): 0
+cmd5 recompute-exports 40/40 (PYTHONPATH=src_py python3 evidence/handoffs/P017-T011/recompute-exports.py): 0
+cmd6 verify-fixtures 40/40 (PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle): 0
+cmd7 repeat-hash 100/100 (PYTHONPATH=src_py python3 -m frameshift repeat-hash --fixture-set tests/fixtures --runs 100): 0

@@ -1,0 +1,13 @@
+
+> frameshift-web@0.3.0-t011 build
+> tsc -b && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 38 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:  0.29 kB
+dist/assets/index-DmFhrijv.css    4.60 kB │ gzip:  1.47 kB
+dist/assets/index-DiiNMaeI.js   258.94 kB │ gzip: 80.88 kB
+✓ built in 1.73s

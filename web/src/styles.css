@@ -1,0 +1,410 @@
+/* T010 visual design (PROJECT_BOOK §8.3): dark post-production lab
+   style. Status is never colour-only: every state carries a text label.
+   Narrow screens (< 900px) collapse to a single column; the timeline
+   table stays fully visible as the text-equivalent view — exact
+   fractions are never hidden (§8.3). */
+
+:root {
+  --bg: #14161a;
+  --panel: #1d2026;
+  --panel-border: #343a44;
+  --text: #e8eaed;
+  --muted: #aab0ba;
+  --accent: #7fb4ff;
+  --accent-dim: #2c4a73;
+  --warn: #f2c94c;
+  --danger: #ff7a7a;
+  --ok: #7be0a3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei",
+    sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+  border-bottom: 1px solid var(--panel-border);
+  padding-bottom: 0.4rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.92em;
+  word-break: break-all;
+}
+
+button,
+select,
+textarea {
+  font: inherit;
+  color: var(--text);
+}
+
+button {
+  background: var(--accent-dim);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #3a5f8f;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--warn);
+  outline-offset: 2px;
+}
+
+select,
+textarea {
+  background: #101216;
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  padding: 0.4rem;
+  width: 100%;
+}
+
+textarea {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.85rem;
+  resize: vertical;
+}
+
+fieldset {
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  margin: 0 0 1rem;
+  padding: 0.75rem;
+}
+
+legend {
+  padding: 0 0.4rem;
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.status-bar {
+  border-bottom: 2px solid var(--accent-dim);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0.2rem 0 0.75rem;
+}
+
+.status-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 0;
+}
+
+.status-list div {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.status-list dt {
+  color: var(--muted);
+}
+
+.status-list dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.status-banner {
+  background: var(--panel);
+  border: 1px solid var(--warn);
+  border-left-width: 6px;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(340px, 5fr) minmax(0, 7fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 1rem;
+  min-width: 0;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.error-text {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.preset-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.preset-list button {
+  background: #262b33;
+  border-color: var(--panel-border);
+  font-size: 0.88rem;
+  padding: 0.35rem 0.6rem;
+}
+
+.declaration-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.declaration-grid label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.hypothesis-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.hypothesis-list button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  width: 100%;
+  text-align: left;
+  background: #262b33;
+  border-color: var(--panel-border);
+}
+
+.hypothesis-list button.selected {
+  border-color: var(--accent);
+  background: #24344a;
+}
+
+.hypothesis-id {
+  font-weight: 700;
+}
+
+.hypothesis-meta {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.legal-list {
+  columns: 2;
+  font-size: 0.92rem;
+}
+
+.segment-strip {
+  display: flex;
+  gap: 4px;
+  margin: 0.75rem 0;
+}
+
+.segment-block {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #262b33;
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  padding: 0.4rem;
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.segment-block.witness-segment {
+  border-color: var(--warn);
+  border-width: 2px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+caption {
+  text-align: left;
+  color: var(--muted);
+  font-size: 0.88rem;
+  padding-bottom: 0.4rem;
+}
+
+th,
+td {
+  border: 1px solid var(--panel-border);
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: #262b33;
+}
+
+tbody tr.witness-row {
+  background: #2e2a18;
+}
+
+tbody tr.witness-row button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--warn);
+  text-decoration: underline;
+  text-align: left;
+}
+
+.witness-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.witness-side {
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+
+.witness-side h3 {
+  margin-top: 0;
+}
+
+dl div {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  margin: 0;
+}
+
+/* Continuity table: keep hypothesis ids on one line (the table scrolls
+   horizontally instead); without this the global code word-break rule
+   splits the id character by character in narrow columns. */
+.continuity-table td code {
+  white-space: nowrap;
+  word-break: normal;
+}
+
+footer {
+  margin-top: 2rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  border-top: 1px solid var(--panel-border);
+  padding-top: 1rem;
+}
+
+/* Narrow screens (§8.3): single column; the timeline table remains the
+   text-equivalent view — exact fractions are never hidden. */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .declaration-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .witness-compare {
+    grid-template-columns: 1fr;
+  }
+
+  dl div {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-list {
+    columns: 1;
+  }
+}

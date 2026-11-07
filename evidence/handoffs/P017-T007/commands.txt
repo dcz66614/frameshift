@@ -1,0 +1,9 @@
+# P017-T007 acceptance commands (run from /home/hatch/workspace/p017-frameshift/)
+# 1. Witness tests only:
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_witness*.py" -v
+# 2. Full regression (must still pass all 175 pre-T007 tests):
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+# 3. Live Oracle three-way cross-check (Python vs live TS BigInt Oracle vs frozen expected, FS-001..FS-040):
+PYTHONPATH=src_py python3 evidence/handoffs/P017-T007/oracle-crosscheck.py
+# 4. S0 fixture regression (T003 harness, Oracle vs frozen expected + Python black-box):
+PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle

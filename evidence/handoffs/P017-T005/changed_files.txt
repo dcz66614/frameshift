@@ -1,0 +1,20 @@
+M src_py/frameshift/continuity.py
+A tests/python/test_continuity.py
+A tests/python/test_continuity_fixtures.py
+A evidence/handoffs/P017-T005/HANDOFF.md
+A evidence/handoffs/P017-T005/TASK_ID.txt
+A evidence/handoffs/P017-T005/base_commit.txt
+A evidence/handoffs/P017-T005/commands.txt
+A evidence/handoffs/P017-T005/exit_codes.txt
+A evidence/handoffs/P017-T005/known_limits.md
+A evidence/handoffs/P017-T005/oracle-crosscheck.py
+A evidence/handoffs/P017-T005/oracle-crosscheck.log
+A evidence/handoffs/P017-T005/oracle-crosscheck.stderr.log
+A evidence/handoffs/P017-T005/stdout.log
+A evidence/handoffs/P017-T005/stderr.log
+A evidence/handoffs/P017-T005/verify-fixtures.log
+A evidence/handoffs/P017-T005/verify-fixtures.stderr.log
+A evidence/handoffs/P017-T005/test_summary.json
+A evidence/handoffs/P017-T005/SHA256SUMS.txt
+A evidence/handoffs/P017-T005/changed_files.txt
+# result_commit.txt: added in follow-up commit (see HANDOFF.md '结果 commit 说明')

@@ -1,0 +1,63 @@
+......frameshift serve: refusing to bind non-loopback host '0.0.0.0': FrameShift serves 127.0.0.1 only
+.frameshift serve: invalid port 'notaport'
+frameshift serve: port must be 1..65535, got 0
+frameshift serve: port must be 1..65535, got 70000
+.frameshift serve: refusing to bind non-loopback host '192.168.1.1': FrameShift serves 127.0.0.1 only
+.frameshift serve: unknown argument '--nope'
+.frameshift: unknown subcommand 'bogus'. Usage: python -m frameshift verify-fixtures | repeat-hash | serve
+.............frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+.frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+.frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 403 -
+.frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 413 -
+frameshift serve: 127.0.0.1 code 414, message Request-URI Too Long
+frameshift serve: 127.0.0.1 "" 414 -
+.frameshift serve: 127.0.0.1 "GET /api/rates HTTP/1.1" 200 -
+.frameshift serve: 127.0.0.1 "GET /assets/index-DVFIaEHD.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 41536)
+.Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+frameshift serve: 127.0.0.1 "GET / HTTP/1.1" 200 -
+.frameshift serve: 127.0.0.1 "GET /../pyproject.toml HTTP/1.1" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 41552)
+.Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+frameshift serve: 127.0.0.1 "GET /does-not-exist HTTP/1.1" 404 -
+.frameshift serve: 127.0.0.1 "POST /api/validate HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+..........................................................................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 346 tests in 2.649s
+
+OK

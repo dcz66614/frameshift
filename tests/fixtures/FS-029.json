@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-029",
+  "source_kind": "AI_GENERATED",
+  "title": "target frame OFF_GRID",
+  "declarations": {
+    "source_rate_hint": "24/1",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "24000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "00:00:00:01"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "24/1|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "24/1|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 1,
+            "picture_frames": 1,
+            "duration_seconds": "1/24",
+            "cumulative_target_boundary": "1000/1001",
+            "off_grid": true
+          }
+        ],
+        "total_picture_frames": 1,
+        "total_duration_seconds": "1/24",
+        "final_target_boundary": "1000/1001"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "Hand: 1 frame at 24 fps = 1/24 s; target 24000/1001 -> 1000/1001, non-integer, OFF_GRID, never rounded."
+}

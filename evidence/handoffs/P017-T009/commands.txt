@@ -1,0 +1,17 @@
+# P017-T009 acceptance commands (run in /home/hatch/workspace/p017-frameshift)
+# All exit codes are 0; see exit_codes.txt.
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_api*.py" -v
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle
+PYTHONPATH=src_py python3 -m frameshift repeat-hash --fixture-set tests/fixtures --runs 100
+# Manual smoke (see smoke-curl.log / smoke-server.log):
+PYTHONPATH=src_py python3 -m frameshift serve --host 127.0.0.1 --port 8765
+curl http://127.0.0.1:8765/api/health
+curl http://127.0.0.1:8765/api/rates
+curl http://127.0.0.1:8765/
+curl -X POST -H 'Content-Type: application/json' --data @tests/fixtures/FS-025.json http://127.0.0.1:8765/api/validate
+curl -X POST -H 'Content-Type: application/json' --data @tests/fixtures/FS-025.json http://127.0.0.1:8765/api/analyze
+curl -X POST -H 'Content-Type: application/json' --data '{"document": <FS-025>, "format": "markdown"}' http://127.0.0.1:8765/api/export
+curl -H 'Host: evil.example' http://127.0.0.1:8765/api/health
+curl -H 'Origin: http://evil.example' http://127.0.0.1:8765/api/health
+PYTHONPATH=src_py python3 -m frameshift serve --host 0.0.0.0 --port 8765

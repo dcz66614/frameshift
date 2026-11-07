@@ -1,0 +1,8 @@
+FS-017: PASS status=NO_VALID_HYPOTHESIS count=0 ids=[] warnings=[] error=DECLARATION_CONFLICT
+FS-018: PASS status=NO_VALID_HYPOTHESIS count=0 ids=[] warnings=[] error=DECLARATION_CONFLICT
+FS-019: PASS status=NO_VALID_HYPOTHESIS count=0 ids=[] warnings=[] error=DECLARATION_CONFLICT
+FS-025: PASS status=AMBIGUOUS count=7 ids=['24/1|NDF|HALF_OPEN', '24000/1001|NDF|HALF_OPEN', '25/1|NDF|HALF_OPEN', '30000/1001|DF|HALF_OPEN', '30000/1001|NDF|HALF_OPEN', '60000/1001|DF|HALF_OPEN', '60000/1001|NDF|HALF_OPEN'] warnings=[] error=None
+FS-026: PASS status=AMBIGUOUS count=2 ids=['30000/1001|DF|HALF_OPEN', '30000/1001|NDF|HALF_OPEN'] warnings=[] error=None
+FS-027: PASS status=AMBIGUOUS count=2 ids=['30000/1001|NDF|CLOSED', '30000/1001|NDF|HALF_OPEN'] warnings=[] error=None
+FS-038: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 ids=['30000/1001|NDF|HALF_OPEN'] warnings=['SEPARATOR_STYLE_MISMATCH'] error=None
+oracle-crosscheck: 7/7 hypothesis fixtures pass

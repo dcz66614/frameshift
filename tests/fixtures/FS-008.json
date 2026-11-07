@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-008",
+  "source_kind": "AI_GENERATED",
+  "title": "23.976 NDF one hour",
+  "declarations": {
+    "source_rate_hint": "24000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "24000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "01:00:00:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "24000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "24000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 86400,
+            "picture_frames": 86400,
+            "duration_seconds": "18018/5",
+            "cumulative_target_boundary": "86400/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 86400,
+        "total_duration_seconds": "18018/5",
+        "final_target_boundary": "86400/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "PROJECT_BOOK §7.1: 86,400 frames, 3603.6 s = 18018/5 s, target 24000/1001 -> 86400."
+}

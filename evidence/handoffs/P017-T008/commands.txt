@@ -1,0 +1,11 @@
+# P017-T008 acceptance commands (run from /home/hatch/workspace/p017-frameshift/)
+# 1. Canonical tests only:
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_canonical*.py" -v
+# 2. Full regression (must still pass all 219 pre-T008 tests):
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+# 3. S0 fixture regression (T003 harness, Oracle vs frozen expected + Python black-box):
+PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle
+# 4. Oracle repeat-hash determinism (100 runs over the whole fixture set):
+PYTHONPATH=src_py python3 -m frameshift repeat-hash --fixture-set tests/fixtures --runs 100
+# 5. Python-side repeat-hash (analyze() 100 runs x 40 fixtures + independent hashlib recomputation):
+PYTHONPATH=src_py python3 evidence/handoffs/P017-T008/repeat-hash-python.py

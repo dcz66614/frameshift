@@ -1,0 +1,9 @@
+frameshift serve: listening on http://127.0.0.1:8765 (loopback only; no external requests)
+frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "GET /api/rates HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "GET / HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "POST /api/validate HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 403 -
+frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 403 -

@@ -1,0 +1,12 @@
+
+> frameshift-web@0.3.0-t011 test:e2e
+> playwright test
+
+
+Running 3 tests using 1 worker
+
+  ✓  1 tests/e2e/export.e2e.ts:34:3 › export › export JSON/Markdown/scenario, re-import and verify the hash (1.4s)
+  ✓  2 tests/e2e/export.e2e.ts:143:3 › export › export invalid file import is rejected with a message (534ms)
+  ✓  3 tests/e2e/full-flow.e2e.ts:55:3 › full-flow › §8.4 ten steps: FS-025 AMBIGUOUS, witness, FS-031/032 continuity, export, re-import, zero external requests (1.4s)
+
+  3 passed (5.1s)

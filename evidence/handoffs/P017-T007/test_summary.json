@@ -1,0 +1,15 @@
+{
+  "task_id": "P017-T007",
+  "base_commit": "6ce19f3712754b30bf019260ef9a9a577431d140",
+  "witness_tests": 44,
+  "full_regression_tests": 219,
+  "pre_t007_tests": 175,
+  "oracle_crosscheck_fixtures": "40/40",
+  "verify_fixtures": "40/40",
+  "exit_codes": {
+    "test_witness": 0,
+    "full_regression": 0,
+    "oracle_crosscheck": 0,
+    "verify_fixtures": 0
+  }
+}

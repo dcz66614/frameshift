@@ -1,0 +1,461 @@
+test_create_server_binds_loopback_only (test_api.BindTests.test_create_server_binds_loopback_only) ... ok
+test_create_server_rejects_0000_before_binding (test_api.BindTests.test_create_server_rejects_0000_before_binding) ... ok
+test_create_server_rejects_bad_port (test_api.BindTests.test_create_server_rejects_bad_port) ... ok
+test_no_float_or_remote_import_in_api_server (test_api.BindTests.test_no_float_or_remote_import_in_api_server) ... ok
+test_validate_bind_host_accepts_loopback (test_api.BindTests.test_validate_bind_host_accepts_loopback) ... ok
+test_validate_bind_host_rejects_non_loopback (test_api.BindTests.test_validate_bind_host_rejects_non_loopback) ... ok
+test_serve_rejects_0000 (test_api.CliTests.test_serve_rejects_0000) ... frameshift serve: refusing to bind non-loopback host '0.0.0.0': FrameShift serves 127.0.0.1 only
+ok
+test_serve_rejects_bad_port (test_api.CliTests.test_serve_rejects_bad_port) ... frameshift serve: invalid port 'notaport'
+frameshift serve: port must be 1..65535, got 0
+frameshift serve: port must be 1..65535, got 70000
+ok
+test_serve_rejects_lan_host (test_api.CliTests.test_serve_rejects_lan_host) ... frameshift serve: refusing to bind non-loopback host '192.168.1.1': FrameShift serves 127.0.0.1 only
+ok
+test_serve_rejects_unknown_arg (test_api.CliTests.test_serve_rejects_unknown_arg) ... frameshift serve: unknown argument '--nope'
+ok
+test_unknown_subcommand (test_api.CliTests.test_unknown_subcommand) ... frameshift: unknown subcommand 'bogus'. Usage: python -m frameshift verify-fixtures | repeat-hash | serve
+ok
+test_export_bare_document_defaults_to_json (test_api.ExportTests.test_export_bare_document_defaults_to_json) ... ok
+test_export_json_matches_analyze (test_api.ExportTests.test_export_json_matches_analyze) ... ok
+test_export_markdown_contains_witness_and_hash (test_api.ExportTests.test_export_markdown_contains_witness_and_hash) ... ok
+test_export_markdown_continuity_uses_classification (test_api.ExportTests.test_export_markdown_continuity_uses_classification) ... ok
+test_export_markdown_deterministic (test_api.ExportTests.test_export_markdown_deterministic) ... ok
+test_export_markdown_via_query_param (test_api.ExportTests.test_export_markdown_via_query_param) ... ok
+test_export_non_string_format_400 (test_api.ExportTests.test_export_non_string_format_400) ... ok
+test_export_unknown_format_400 (test_api.ExportTests.test_export_unknown_format_400) ... ok
+test_health_http (test_api.HealthRatesTests.test_health_http) ... ok
+test_health_payload (test_api.HealthRatesTests.test_health_payload) ... ok
+test_rates_five_exact_profiles (test_api.HealthRatesTests.test_rates_five_exact_profiles) ... ok
+test_rates_http (test_api.HealthRatesTests.test_rates_http) ... ok
+test_live_analyze_fs025 (test_api.LiveServerTests.test_live_analyze_fs025) ... frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_live_health (test_api.LiveServerTests.test_live_health) ... frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 200 -
+ok
+test_live_hostile_host_header_raw_socket (test_api.LiveServerTests.test_live_hostile_host_header_raw_socket) ... frameshift serve: 127.0.0.1 "GET /api/health HTTP/1.1" 403 -
+ok
+test_live_oversized_body_413 (test_api.LiveServerTests.test_live_oversized_body_413) ... frameshift serve: 127.0.0.1 "POST /api/analyze HTTP/1.1" 413 -
+frameshift serve: 127.0.0.1 code 414, message Request-URI Too Long
+ok
+frameshift serve: 127.0.0.1 "" 414 -
+test_live_rates (test_api.LiveServerTests.test_live_rates) ... ----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59948)
+frameshift serve: 127.0.0.1 "GET /api/rates HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+ok
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+test_live_static_asset (test_api.LiveServerTests.test_live_static_asset) ...   File "/usr/lib/python3.12/http/server.py", line 409, in handle_one_request
+    self.send_error(HTTPStatus.REQUEST_URI_TOO_LONG)
+  File "/usr/lib/python3.12/http/server.py", line 491, in send_error
+    self.wfile.write(body)
+  File "/usr/lib/python3.12/socketserver.py", line 840, in write
+    self._sock.sendall(b)
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+frameshift serve: 127.0.0.1 "GET /assets/index-DhH0P9eq.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59956)
+ok
+test_live_static_index (test_api.LiveServerTests.test_live_static_index) ... Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 438, in handle
+    self.handle_one_request()
+frameshift serve: 127.0.0.1 "GET / HTTP/1.1" 200 -
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+ok
+test_live_static_traversal_rejected (test_api.LiveServerTests.test_live_static_traversal_rejected) ... frameshift serve: 127.0.0.1 "GET /../pyproject.toml HTTP/1.1" 404 -
+ok
+test_live_unknown_path_404 (test_api.LiveServerTests.test_live_unknown_path_404) ... frameshift serve: 127.0.0.1 "GET /does-not-exist HTTP/1.1" 404 -
+ok
+test_live_validate_and_export (test_api.LiveServerTests.test_live_validate_and_export) ... frameshift serve: 127.0.0.1 "POST /api/validate HTTP/1.1" 200 -
+frameshift serve: 127.0.0.1 "POST /api/export HTTP/1.1" 200 -
+ok
+test_host_with_port_accepted (test_api.LoopbackHeaderTests.test_host_with_port_accepted) ... ok
+test_loopback_hosts_accepted (test_api.LoopbackHeaderTests.test_loopback_hosts_accepted) ... ok
+test_loopback_origin_accepted (test_api.LoopbackHeaderTests.test_loopback_origin_accepted) ... ok
+test_non_loopback_host_header_403 (test_api.LoopbackHeaderTests.test_non_loopback_host_header_403) ... ok
+test_non_loopback_hosts_rejected (test_api.LoopbackHeaderTests.test_non_loopback_hosts_rejected) ... ok
+test_non_loopback_origin_403 (test_api.LoopbackHeaderTests.test_non_loopback_origin_403) ... ok
+test_invalid_json_400 (test_api.RoutingErrorTests.test_invalid_json_400) ... ok
+test_nan_constant_400 (test_api.RoutingErrorTests.test_nan_constant_400) ... ok
+test_non_utf8_body_400 (test_api.RoutingErrorTests.test_non_utf8_body_400) ... ok
+test_oversized_body_413 (test_api.RoutingErrorTests.test_oversized_body_413) ... ok
+test_query_string_ignored_for_health (test_api.RoutingErrorTests.test_query_string_ignored_for_health) ... ok
+test_unknown_path_404 (test_api.RoutingErrorTests.test_unknown_path_404) ... ok
+test_wrong_method_405 (test_api.RoutingErrorTests.test_wrong_method_405) ... ok
+test_analyze_all_frozen_fixtures_match_direct_analyze (test_api.ValidateAnalyzeTests.test_analyze_all_frozen_fixtures_match_direct_analyze) ... ok
+test_analyze_continuity_label_skip_only (test_api.ValidateAnalyzeTests.test_analyze_continuity_label_skip_only) ... ok
+test_analyze_deterministic_bytes_and_recomputable_hash (test_api.ValidateAnalyzeTests.test_analyze_deterministic_bytes_and_recomputable_hash) ... ok
+test_analyze_float_in_body_maps_to_invalid_input (test_api.ValidateAnalyzeTests.test_analyze_float_in_body_maps_to_invalid_input) ... ok
+test_analyze_malformed_doc_returns_invalid_input_http_200 (test_api.ValidateAnalyzeTests.test_analyze_malformed_doc_returns_invalid_input_http_200) ... ok
+test_analyze_matches_frozen_analyze (test_api.ValidateAnalyzeTests.test_analyze_matches_frozen_analyze) ... ok
+test_analyze_non_dict_json_returns_invalid_input (test_api.ValidateAnalyzeTests.test_analyze_non_dict_json_returns_invalid_input) ... ok
+test_validate_ambiguous_fixture (test_api.ValidateAnalyzeTests.test_validate_ambiguous_fixture) ... ok
+test_validate_http (test_api.ValidateAnalyzeTests.test_validate_http) ... ok
+test_validate_malformed_is_invalid_not_exception (test_api.ValidateAnalyzeTests.test_validate_malformed_is_invalid_not_exception) ... ok
+test_validate_over_500_segments (test_api.ValidateAnalyzeTests.test_validate_over_500_segments) ... ok
+test_500_segments_allowed (test_canonical.TestAnalyzeOutput.test_500_segments_allowed) ... ok
+test_all_40_fixtures_match_frozen_expected (test_canonical.TestAnalyzeOutput.test_all_40_fixtures_match_frozen_expected) ... ok
+test_analyze_output_is_json_ready (test_canonical.TestAnalyzeOutput.test_analyze_output_is_json_ready) ... ok
+test_bounded_incomplete_501_segments (test_canonical.TestAnalyzeOutput.test_bounded_incomplete_501_segments) ... ok
+test_continuity_findings_per_surviving_hypothesis (test_canonical.TestAnalyzeOutput.test_continuity_findings_per_surviving_hypothesis) ... ok
+test_excluded_hypothesis_is_recorded_not_hidden (test_canonical.TestAnalyzeOutput.test_excluded_hypothesis_is_recorded_not_hidden) ... ok
+test_fs025_full_output_matches_frozen_expected (test_canonical.TestAnalyzeOutput.test_fs025_full_output_matches_frozen_expected) ... ok
+test_fs029_off_grid_exact_fraction_not_rounded (test_canonical.TestAnalyzeOutput.test_fs029_off_grid_exact_fraction_not_rounded) ... ok
+test_fs031_continuity_label_skip_only (test_canonical.TestAnalyzeOutput.test_fs031_continuity_label_skip_only) ... ok
+test_fs033_59_94_pair_label_skip_only (test_canonical.TestAnalyzeOutput.test_fs033_59_94_pair_label_skip_only) ... ok
+test_fs037_exact_target_fraction (test_canonical.TestAnalyzeOutput.test_fs037_exact_target_fraction) ... ok
+test_no_valid_hypothesis (test_canonical.TestAnalyzeOutput.test_no_valid_hypothesis) ... ok
+test_output_field_set_is_exactly_documented (test_canonical.TestAnalyzeOutput.test_output_field_set_is_exactly_documented) ... ok
+test_valid_hypotheses_shape_and_order (test_canonical.TestAnalyzeOutput.test_valid_hypotheses_shape_and_order) ... ok
+test_drops_unconsumed_metadata (test_canonical.TestCanonicalInput.test_drops_unconsumed_metadata) ... ok
+test_malformed_values_sanitize_deterministically (test_canonical.TestCanonicalInput.test_malformed_values_sanitize_deterministically) ... ok
+test_non_dict_doc_has_stable_shape (test_canonical.TestCanonicalInput.test_non_dict_doc_has_stable_shape) ... ok
+test_normalizes_display_name_rate_hint (test_canonical.TestCanonicalInput.test_normalizes_display_name_rate_hint) ... ok
+test_segments_keep_only_contract_fields_in_order (test_canonical.TestCanonicalInput.test_segments_keep_only_contract_fields_in_order) ... ok
+test_dict_insertion_order_is_irrelevant (test_canonical.TestCanonicalJson.test_dict_insertion_order_is_irrelevant) ... ok
+test_exact_times_are_strings_not_numbers (test_canonical.TestCanonicalJson.test_exact_times_are_strings_not_numbers) ... ok
+test_keeps_unicode_literal (test_canonical.TestCanonicalJson.test_keeps_unicode_literal) ... ok
+test_sha256_hex_known_vectors (test_canonical.TestCanonicalJson.test_sha256_hex_known_vectors) ... ok
+test_sha256_hex_rejects_text (test_canonical.TestCanonicalJson.test_sha256_hex_rejects_text) ... ok
+test_sorts_keys_and_removes_whitespace (test_canonical.TestCanonicalJson.test_sorts_keys_and_removes_whitespace) ... ok
+test_canonical_error_is_not_a_frameshift_error (test_canonical.TestCanonicalize.test_canonical_error_is_not_a_frameshift_error) ... ok
+test_fraction_becomes_normalized_string (test_canonical.TestCanonicalize.test_fraction_becomes_normalized_string) ... ok
+test_idempotent (test_canonical.TestCanonicalize.test_idempotent) ... ok
+test_int_is_not_bool_confused (test_canonical.TestCanonicalize.test_int_is_not_bool_confused) ... ok
+test_nested_structures (test_canonical.TestCanonicalize.test_nested_structures) ... ok
+test_passthrough_types (test_canonical.TestCanonicalize.test_passthrough_types) ... ok
+test_rejects_float_anywhere (test_canonical.TestCanonicalize.test_rejects_float_anywhere) ... ok
+test_rejects_non_string_keys (test_canonical.TestCanonicalize.test_rejects_non_string_keys) ... ok
+test_rejects_other_types (test_canonical.TestCanonicalize.test_rejects_other_types) ... ok
+test_tuple_becomes_list (test_canonical.TestCanonicalize.test_tuple_becomes_list) ... ok
+test_changes_with_algorithm_version (test_canonical.TestComputeRunHash.test_changes_with_algorithm_version) ... ok
+test_changes_with_input (test_canonical.TestComputeRunHash.test_changes_with_input) ... ok
+test_changes_with_result (test_canonical.TestComputeRunHash.test_changes_with_result) ... ok
+test_deterministic (test_canonical.TestComputeRunHash.test_deterministic) ... ok
+test_format (test_canonical.TestComputeRunHash.test_format) ... ok
+test_recomputable_by_hand (test_canonical.TestComputeRunHash.test_recomputable_by_hand) ... ok
+test_fraction_str_integer_carries_denominator (test_canonical.TestFractionStrings.test_fraction_str_integer_carries_denominator) ... ok
+test_fraction_str_reduces (test_canonical.TestFractionStrings.test_fraction_str_reduces) ... ok
+test_fraction_str_rejects_non_fraction (test_canonical.TestFractionStrings.test_fraction_str_rejects_non_fraction) ... ok
+test_all_hypotheses_parse_fail_is_invalid_input (test_canonical.TestInvalidInputMapping.test_all_hypotheses_parse_fail_is_invalid_input) ... ok
+test_display_name_target_is_rejected (test_canonical.TestInvalidInputMapping.test_display_name_target_is_rejected) ... ok
+test_malformed_assertion_float_step (test_canonical.TestInvalidInputMapping.test_malformed_assertion_float_step) ... ok
+test_malformed_assertion_missing_step (test_canonical.TestInvalidInputMapping.test_malformed_assertion_missing_step) ... ok
+test_missing_declarations (test_canonical.TestInvalidInputMapping.test_missing_declarations) ... ok
+test_missing_hint_key (test_canonical.TestInvalidInputMapping.test_missing_hint_key) ... ok
+test_missing_schema (test_canonical.TestInvalidInputMapping.test_missing_schema) ... ok
+test_missing_segment_field (test_canonical.TestInvalidInputMapping.test_missing_segment_field) ... ok
+test_missing_target (test_canonical.TestInvalidInputMapping.test_missing_target) ... ok
+test_non_dict_doc (test_canonical.TestInvalidInputMapping.test_non_dict_doc) ... ok
+test_unsupported_target (test_canonical.TestInvalidInputMapping.test_unsupported_target) ... ok
+test_wrong_schema (test_canonical.TestInvalidInputMapping.test_wrong_schema) ... ok
+test_100_runs_identical (test_canonical.TestRunHashDeterminism.test_100_runs_identical) ... ok
+test_hash_differs_across_fixtures (test_canonical.TestRunHashDeterminism.test_hash_differs_across_fixtures) ... ok
+test_hash_insensitive_to_dict_key_order (test_canonical.TestRunHashDeterminism.test_hash_insensitive_to_dict_key_order) ... ok
+test_hash_insensitive_to_display_name_rate_hint (test_canonical.TestRunHashDeterminism.test_hash_insensitive_to_display_name_rate_hint) ... ok
+test_hash_insensitive_to_unconsumed_metadata (test_canonical.TestRunHashDeterminism.test_hash_insensitive_to_unconsumed_metadata) ... ok
+test_hash_sensitive_to_assertion (test_canonical.TestRunHashDeterminism.test_hash_sensitive_to_assertion) ... ok
+test_hash_sensitive_to_endpoint_hint (test_canonical.TestRunHashDeterminism.test_hash_sensitive_to_endpoint_hint) ... ok
+test_hash_sensitive_to_rate_hint (test_canonical.TestRunHashDeterminism.test_hash_sensitive_to_rate_hint) ... ok
+test_hash_sensitive_to_scenario_id (test_canonical.TestRunHashDeterminism.test_hash_sensitive_to_scenario_id) ... ok
+test_hash_sensitive_to_segment_label (test_canonical.TestRunHashDeterminism.test_hash_sensitive_to_segment_label) ... ok
+test_hash_sensitive_to_target_rate (test_canonical.TestRunHashDeterminism.test_hash_sensitive_to_target_rate) ... ok
+test_no_wall_clock_random_or_float_in_sources (test_canonical.TestRunHashDeterminism.test_no_wall_clock_random_or_float_in_sources) ... ok
+test_run_hash_recomputable_for_invalid_input (test_canonical.TestRunHashDeterminism.test_run_hash_recomputable_for_invalid_input) ... ok
+test_run_hash_recomputable_independently (test_canonical.TestRunHashDeterminism.test_run_hash_recomputable_independently) ... ok
+test_23976_ndf_contiguous (test_continuity.TestClassifyContinuityLabels.test_23976_ndf_contiguous) ... ok
+test_25_ndf_multi_frame_step (test_continuity.TestClassifyContinuityLabels.test_25_ndf_multi_frame_step) ... ok
+test_2997_df_actual_gap (test_continuity.TestClassifyContinuityLabels.test_2997_df_actual_gap) ... ok
+test_2997_df_label_skip_only (test_continuity.TestClassifyContinuityLabels.test_2997_df_label_skip_only) ... ok
+test_5994_full_frame_vendor_label_raises (test_continuity.TestClassifyContinuityLabels.test_5994_full_frame_vendor_label_raises) ... ok
+test_5994_pair_df_actual_gap (test_continuity.TestClassifyContinuityLabels.test_5994_pair_df_actual_gap) ... ok
+test_5994_pair_df_label_skip_only (test_continuity.TestClassifyContinuityLabels.test_5994_pair_df_label_skip_only) ... ok
+test_5994_pair_odd_expected_step (test_continuity.TestClassifyContinuityLabels.test_5994_pair_odd_expected_step) ... ok
+test_df_ten_minute_boundary_is_contiguous_not_skip (test_continuity.TestClassifyContinuityLabels.test_df_ten_minute_boundary_is_contiguous_not_skip) ... ok
+test_duplicate_same_label (test_continuity.TestClassifyContinuityLabels.test_duplicate_same_label) ... ok
+test_illegal_df_combination_raises (test_continuity.TestClassifyContinuityLabels.test_illegal_df_combination_raises) ... ok
+test_mode_and_rate_normalisation (test_continuity.TestClassifyContinuityLabels.test_mode_and_rate_normalisation) ... ok
+test_ndf_contiguous (test_continuity.TestClassifyContinuityLabels.test_ndf_contiguous) ... ok
+test_reversed_labels (test_continuity.TestClassifyContinuityLabels.test_reversed_labels) ... ok
+test_skipped_df_label_raises_not_guessed (test_continuity.TestClassifyContinuityLabels.test_skipped_df_label_raises_not_guessed) ... ok
+test_actual_gap (test_continuity.TestClassifyStepPure.test_actual_gap) ... ok
+test_actual_gap_5994_pair (test_continuity.TestClassifyStepPure.test_actual_gap_5994_pair) ... ok
+test_contiguous (test_continuity.TestClassifyStepPure.test_contiguous) ... ok
+test_duplicate_zero_step (test_continuity.TestClassifyStepPure.test_duplicate_zero_step) ... ok
+test_fewer_than_expected_is_oracle_gap_with_negative_missing (test_continuity.TestClassifyStepPure.test_fewer_than_expected_is_oracle_gap_with_negative_missing) ... ok
+test_label_skip_only (test_continuity.TestClassifyStepPure.test_label_skip_only) ... ok
+test_non_integer_steps_rejected (test_continuity.TestClassifyStepPure.test_non_integer_steps_rejected) ... ok
+test_resolution_insufficient_beats_duplicate (test_continuity.TestClassifyStepPure.test_resolution_insufficient_beats_duplicate) ... ok
+test_resolution_insufficient_even_step_is_classified (test_continuity.TestClassifyStepPure.test_resolution_insufficient_even_step_is_classified) ... ok
+test_resolution_rule_is_5994_only (test_continuity.TestClassifyStepPure.test_resolution_rule_is_5994_only) ... ok
+test_reversed_negative_step (test_continuity.TestClassifyStepPure.test_reversed_negative_step) ... ok
+test_unknown_rate_rejected (test_continuity.TestClassifyStepPure.test_unknown_rate_rejected) ... ok
+test_continuity_contains_no_float_call (test_continuity.TestIntervalContractAndFindingShape.test_continuity_contains_no_float_call) ... ok
+test_finding_is_frozen_and_serialises_in_oracle_order (test_continuity.TestIntervalContractAndFindingShape.test_finding_is_frozen_and_serialises_in_oracle_order) ... ok
+test_interval_step_feeds_classifier (test_continuity.TestIntervalContractAndFindingShape.test_interval_step_feeds_classifier) ... ok
+test_no_segment_inference_entry_point (test_continuity.TestIntervalContractAndFindingShape.test_no_segment_inference_entry_point) ... ok
+test_df_minute_boundary_skip_is_two (test_continuity.TestLabelSkipArithmetic.test_df_minute_boundary_skip_is_two) ... ok
+test_df_pair_skip_is_two_labels (test_continuity.TestLabelSkipArithmetic.test_df_pair_skip_is_two_labels) ... ok
+test_df_second_minute_boundary_skip_is_two (test_continuity.TestLabelSkipArithmetic.test_df_second_minute_boundary_skip_is_two) ... ok
+test_df_ten_minute_boundary_skip_is_zero (test_continuity.TestLabelSkipArithmetic.test_df_ten_minute_boundary_skip_is_zero) ... ok
+test_ndf_skip_is_zero (test_continuity.TestLabelSkipArithmetic.test_ndf_skip_is_zero) ... ok
+test_reversed_df_boundary_skip_is_negative_two (test_continuity.TestLabelSkipArithmetic.test_reversed_df_boundary_skip_is_negative_two) ... ok
+test_assertion_object_and_dict_agree (test_continuity.TestNotAssertedAndExplicitOnly.test_assertion_object_and_dict_agree) ... ok
+test_malformed_assertion_raises_not_not_asserted (test_continuity.TestNotAssertedAndExplicitOnly.test_malformed_assertion_raises_not_not_asserted) ... ok
+test_multiple_assertions_keep_order (test_continuity.TestNotAssertedAndExplicitOnly.test_multiple_assertions_keep_order) ... ok
+test_no_assertions_yields_no_findings (test_continuity.TestNotAssertedAndExplicitOnly.test_no_assertions_yields_no_findings) ... ok
+test_not_asserted_finding_shape (test_continuity.TestNotAssertedAndExplicitOnly.test_not_asserted_finding_shape) ... ok
+test_same_assertion_parses_under_ndf (test_continuity.TestNotAssertedAndExplicitOnly.test_same_assertion_parses_under_ndf) ... ok
+test_unparseable_assertion_becomes_not_asserted (test_continuity.TestNotAssertedAndExplicitOnly.test_unparseable_assertion_becomes_not_asserted) ... ok
+test_all_continuity_fixtures (test_continuity_fixtures.TestContinuityFixtures.test_all_continuity_fixtures) ... ok
+test_fixture_set_is_complete (test_continuity_fixtures.TestContinuityFixtures.test_fixture_set_is_complete) ... ok
+test_status_by_count (test_hypotheses.TestCandidateStatus.test_status_by_count) ... ok
+test_status_rejects_bad_counts (test_hypotheses.TestCandidateStatus.test_status_rejects_bad_counts) ... ok
+test_23976_df_is_no_valid_hypothesis (test_hypotheses.TestDeclarationConflict.test_23976_df_is_no_valid_hypothesis) ... ok
+test_24_df_and_25_df_conflict (test_hypotheses.TestDeclarationConflict.test_24_df_and_25_df_conflict) ... ok
+test_conflict_result_is_a_valid_enumeration_result (test_hypotheses.TestDeclarationConflict.test_conflict_result_is_a_valid_enumeration_result) ... ok
+test_illegal_combo_is_not_rewritten_to_ndf (test_hypotheses.TestDeclarationConflict.test_illegal_combo_is_not_rewritten_to_ndf) ... ok
+test_unknown_endpoint_value_conflicts (test_hypotheses.TestDeclarationConflict.test_unknown_endpoint_value_conflicts) ... ok
+test_unknown_mode_value_conflicts (test_hypotheses.TestDeclarationConflict.test_unknown_mode_value_conflicts) ... ok
+test_unknown_rate_value_conflicts (test_hypotheses.TestDeclarationConflict.test_unknown_rate_value_conflicts) ... ok
+test_from_dict_keeps_unknown_rate_value_verbatim (test_hypotheses.TestDeclarations.test_from_dict_keeps_unknown_rate_value_verbatim) ... ok
+test_from_dict_normalises_case_and_display_name (test_hypotheses.TestDeclarations.test_from_dict_normalises_case_and_display_name) ... ok
+test_from_dict_rejects_empty_hint (test_hypotheses.TestDeclarations.test_from_dict_rejects_empty_hint) ... ok
+test_from_dict_rejects_missing_key (test_hypotheses.TestDeclarations.test_from_dict_rejects_missing_key) ... ok
+test_from_dict_rejects_non_dict (test_hypotheses.TestDeclarations.test_from_dict_rejects_non_dict) ... ok
+test_from_dict_rejects_non_string_hint (test_hypotheses.TestDeclarations.test_from_dict_rejects_non_string_hint) ... ok
+test_from_dict_round_trip (test_hypotheses.TestDeclarations.test_from_dict_round_trip) ... ok
+test_5994_pair_profile_in_detail (test_hypotheses.TestFullEnumeration.test_5994_pair_profile_in_detail) ... ok
+test_all_unknown_excludes_exactly_three_illegal_combos (test_hypotheses.TestFullEnumeration.test_all_unknown_excludes_exactly_three_illegal_combos) ... ok
+test_all_unknown_yields_fourteen (test_hypotheses.TestFullEnumeration.test_all_unknown_yields_fourteen) ... ok
+test_enumeration_is_deterministic (test_hypotheses.TestFullEnumeration.test_enumeration_is_deterministic) ... ok
+test_every_hypothesis_carries_profile_mode_endpoint_reason (test_hypotheses.TestFullEnumeration.test_every_hypothesis_carries_profile_mode_endpoint_reason) ... ok
+test_every_hypothesis_is_legal (test_hypotheses.TestFullEnumeration.test_every_hypothesis_is_legal) ... ok
+test_hypotheses_are_sorted_by_id (test_hypotheses.TestFullEnumeration.test_hypotheses_are_sorted_by_id) ... ok
+test_narrowing_notes_state_the_unknowns (test_hypotheses.TestFullEnumeration.test_narrowing_notes_state_the_unknowns) ... ok
+test_no_float_in_source (test_hypotheses.TestFullEnumeration.test_no_float_in_source) ... ok
+test_no_probability_ranking (test_hypotheses.TestFullEnumeration.test_no_probability_ranking) ... ok
+test_to_dict_is_oracle_shape (test_hypotheses.TestFullEnumeration.test_to_dict_is_oracle_shape) ... ok
+test_id_format (test_hypotheses.TestHypothesisId.test_id_format) ... ok
+test_id_normalises_display_name (test_hypotheses.TestHypothesisId.test_id_normalises_display_name) ... ok
+test_id_rejects_unknown_endpoint (test_hypotheses.TestHypothesisId.test_id_rejects_unknown_endpoint) ... ok
+test_id_rejects_unknown_mode (test_hypotheses.TestHypothesisId.test_id_rejects_unknown_mode) ... ok
+test_each_legal_combo_has_a_reason (test_hypotheses.TestLegalityReason.test_each_legal_combo_has_a_reason) ... ok
+test_illegal_combo_raises (test_hypotheses.TestLegalityReason.test_illegal_combo_raises) ... ok
+test_accepts_declarations_object (test_hypotheses.TestNarrowing.test_accepts_declarations_object) ... ok
+test_endpoint_unknown_at_2997_ndf_is_two (test_hypotheses.TestNarrowing.test_endpoint_unknown_at_2997_ndf_is_two) ... ok
+test_mode_unknown_at_2997_is_two (test_hypotheses.TestNarrowing.test_mode_unknown_at_2997_is_two) ... ok
+test_narrowing_notes_name_the_fixed_dimensions (test_hypotheses.TestNarrowing.test_narrowing_notes_name_the_fixed_dimensions) ... ok
+test_rate_unknown_endpoint_half_open_is_seven (test_hypotheses.TestNarrowing.test_rate_unknown_endpoint_half_open_is_seven) ... ok
+test_single_explicit_legal_combination (test_hypotheses.TestNarrowing.test_single_explicit_legal_combination) ... ok
+test_colon_is_not_df (test_hypotheses.TestSeparatorHint.test_colon_is_not_df) ... ok
+test_semicolon_suggests_df (test_hypotheses.TestSeparatorHint.test_semicolon_suggests_df) ... ok
+test_unparseable_label_has_no_hint (test_hypotheses.TestSeparatorHint.test_unparseable_label_has_no_hint) ... ok
+test_df_hint_with_colon_does_not_warn (test_hypotheses.TestSeparatorMismatch.test_df_hint_with_colon_does_not_warn) ... ok
+test_df_hint_with_semicolon_does_not_warn (test_hypotheses.TestSeparatorMismatch.test_df_hint_with_semicolon_does_not_warn) ... ok
+test_malformed_declarations_rejected (test_hypotheses.TestSeparatorMismatch.test_malformed_declarations_rejected) ... ok
+test_malformed_segments_rejected (test_hypotheses.TestSeparatorMismatch.test_malformed_segments_rejected) ... ok
+test_mixed_separator_second_label_warns (test_hypotheses.TestSeparatorMismatch.test_mixed_separator_second_label_warns) ... ok
+test_ndf_hint_with_colon_does_not_warn (test_hypotheses.TestSeparatorMismatch.test_ndf_hint_with_colon_does_not_warn) ... ok
+test_ndf_hint_with_semicolon_warns (test_hypotheses.TestSeparatorMismatch.test_ndf_hint_with_semicolon_warns) ... ok
+test_no_segments_no_warning (test_hypotheses.TestSeparatorMismatch.test_no_segments_no_warning) ... ok
+test_unknown_mode_no_top_level_warning_but_ndf_flagged (test_hypotheses.TestSeparatorMismatch.test_unknown_mode_no_top_level_warning_but_ndf_flagged) ... ok
+test_all_hypothesis_fixtures (test_hypotheses_fixtures.TestHypothesesFixtures.test_all_hypothesis_fixtures) ... ok
+test_fixture_set_is_complete (test_hypotheses_fixtures.TestHypothesesFixtures.test_fixture_set_is_complete) ... ok
+test_closed_100_150_is_51_units_everywhere (test_intervals.TestAllLegalProfiles.test_closed_100_150_is_51_units_everywhere) ... ok
+test_closed_single_address_is_one_unit_everywhere (test_intervals.TestAllLegalProfiles.test_closed_single_address_is_one_unit_everywhere) ... ok
+test_half_open_100_150_is_50_units_everywhere (test_intervals.TestAllLegalProfiles.test_half_open_100_150_is_50_units_everywhere) ... ok
+test_closed_100_150_2997_is_51_frames (test_intervals.TestCanonicalSection74.test_closed_100_150_2997_is_51_frames) ... ok
+test_closed_100_150_5994_pair_is_102_frames (test_intervals.TestCanonicalSection74.test_closed_100_150_5994_pair_is_102_frames) ... ok
+test_half_open_100_150_2997_is_50_frames (test_intervals.TestCanonicalSection74.test_half_open_100_150_2997_is_50_frames) ... ok
+test_half_open_100_150_5994_pair_is_100_frames (test_intervals.TestCanonicalSection74.test_half_open_100_150_5994_pair_is_100_frames) ... ok
+test_23976_closed_one_hour_is_86401_frames (test_intervals.TestIntervalFromLabels.test_23976_closed_one_hour_is_86401_frames) ... ok
+test_2997_df_minute_boundary_closed_is_two_frames (test_intervals.TestIntervalFromLabels.test_2997_df_minute_boundary_closed_is_two_frames) ... ok
+test_2997_df_minute_boundary_half_open_is_one_frame (test_intervals.TestIntervalFromLabels.test_2997_df_minute_boundary_half_open_is_one_frame) ... ok
+test_2997_ndf_labels (test_intervals.TestIntervalFromLabels.test_2997_ndf_labels) ... ok
+test_5994_df_minute_boundary_closed_is_four_frames (test_intervals.TestIntervalFromLabels.test_5994_df_minute_boundary_closed_is_four_frames) ... ok
+test_5994_df_minute_boundary_half_open_is_two_frames (test_intervals.TestIntervalFromLabels.test_5994_df_minute_boundary_half_open_is_two_frames) ... ok
+test_5994_full_frame_vendor_label_propagates_rejection (test_intervals.TestIntervalFromLabels.test_5994_full_frame_vendor_label_propagates_rejection) ... ok
+test_5994_pair_labels (test_intervals.TestIntervalFromLabels.test_5994_pair_labels) ... ok
+test_result_is_frozen_and_exactly_typed (test_intervals.TestIntervalFromLabels.test_result_is_frozen_and_exactly_typed) ... ok
+test_skipped_df_label_propagates_parse_rejection (test_intervals.TestIntervalFromLabels.test_skipped_df_label_propagates_parse_rejection) ... ok
+test_closed_reversed_rejected (test_intervals.TestInvalidIntervals.test_closed_reversed_rejected) ... ok
+test_endpoint_name_is_normalised (test_intervals.TestInvalidIntervals.test_endpoint_name_is_normalised) ... ok
+test_half_open_reversed_rejected (test_intervals.TestInvalidIntervals.test_half_open_reversed_rejected) ... ok
+test_half_open_zero_length_rejected (test_intervals.TestInvalidIntervals.test_half_open_zero_length_rejected) ... ok
+test_illegal_df_combination_rejected_not_rewritten (test_intervals.TestInvalidIntervals.test_illegal_df_combination_rejected_not_rewritten) ... ok
+test_negative_label_index_rejected (test_intervals.TestInvalidIntervals.test_negative_label_index_rejected) ... ok
+test_non_integer_label_index_rejected (test_intervals.TestInvalidIntervals.test_non_integer_label_index_rejected) ... ok
+test_unknown_endpoint_rejected (test_intervals.TestInvalidIntervals.test_unknown_endpoint_rejected) ... ok
+test_intervals_contains_no_float_call (test_intervals.TestNoFloatInIntervals.test_intervals_contains_no_float_call) ... ok
+test_all_interval_fixtures (test_intervals_fixtures.TestIntervalFixtures.test_all_interval_fixtures) ... ok
+test_fixture_set_is_complete (test_intervals_fixtures.TestIntervalFixtures.test_fixture_set_is_complete) ... ok
+test_export_json_and_markdown_still_work (test_io.ApiExportScenarioTests.test_export_json_and_markdown_still_work) ... ok
+test_export_scenario_of_invalid_input_still_exports (test_io.ApiExportScenarioTests.test_export_scenario_of_invalid_input_still_exports) ... ok
+test_export_scenario_returns_original_document (test_io.ApiExportScenarioTests.test_export_scenario_returns_original_document) ... ok
+test_export_scenario_via_query_param (test_io.ApiExportScenarioTests.test_export_scenario_via_query_param) ... ok
+test_exported_scenario_reanalyzes_to_same_hash (test_io.ApiExportScenarioTests.test_exported_scenario_reanalyzes_to_same_hash) ... ok
+test_export_is_canonical_bytes (test_io.ExportAnalysisJsonTests.test_export_is_canonical_bytes) ... ok
+test_export_is_deterministic (test_io.ExportAnalysisJsonTests.test_export_is_deterministic) ... ok
+test_export_parses_back_to_analyze_result (test_io.ExportAnalysisJsonTests.test_export_parses_back_to_analyze_result) ... ok
+test_hand_recomputation_for_all_fixtures (test_io.ExportAnalysisJsonTests.test_hand_recomputation_for_all_fixtures) ... ok
+test_hash_recomputable_by_hand_with_hashlib (test_io.ExportAnalysisJsonTests.test_hash_recomputable_by_hand_with_hashlib) ... ok
+test_all_fixtures_round_trip_with_same_hash (test_io.ExportScenarioTests.test_all_fixtures_round_trip_with_same_hash) ... ok
+test_export_is_deterministic (test_io.ExportScenarioTests.test_export_is_deterministic) ... ok
+test_export_keeps_chinese_labels_literal (test_io.ExportScenarioTests.test_export_keeps_chinese_labels_literal) ... ok
+test_export_preserves_unconsumed_metadata (test_io.ExportScenarioTests.test_export_preserves_unconsumed_metadata) ... ok
+test_float_document_round_trips_and_hashes_the_same (test_io.ExportScenarioTests.test_float_document_round_trips_and_hashes_the_same) ... ok
+test_round_trip_preserves_run_hash (test_io.ExportScenarioTests.test_round_trip_preserves_run_hash) ... ok
+test_round_trip_reimports_to_same_document (test_io.ExportScenarioTests.test_round_trip_reimports_to_same_document) ... ok
+test_edit_list_is_not_an_analysis (test_io.LoadAnalysisTests.test_edit_list_is_not_an_analysis) ... ok
+test_exported_analysis_loads (test_io.LoadAnalysisTests.test_exported_analysis_loads) ... ok
+test_analysis_json_is_not_an_edit_list (test_io.LoadEditListTests.test_analysis_json_is_not_an_edit_list) ... ok
+test_bytes_input_loads (test_io.LoadEditListTests.test_bytes_input_loads) ... ok
+test_fixture_loads (test_io.LoadEditListTests.test_fixture_loads) ... ok
+test_invalid_json_rejected (test_io.LoadEditListTests.test_invalid_json_rejected) ... ok
+test_missing_schema_rejected (test_io.LoadEditListTests.test_missing_schema_rejected) ... ok
+test_non_object_rejected (test_io.LoadEditListTests.test_non_object_rejected) ... ok
+test_wrong_schema_rejected (test_io.LoadEditListTests.test_wrong_schema_rejected) ... ok
+test_invalid_json_rejected (test_io.ParseJsonTextTests.test_invalid_json_rejected) ... ok
+test_nan_and_infinity_rejected (test_io.ParseJsonTextTests.test_nan_and_infinity_rejected) ... ok
+test_non_text_input_rejected (test_io.ParseJsonTextTests.test_non_text_input_rejected) ... ok
+test_non_utf8_bytes_rejected (test_io.ParseJsonTextTests.test_non_utf8_bytes_rejected) ... ok
+test_valid_object_and_array (test_io.ParseJsonTextTests.test_valid_object_and_array) ... ok
+test_fs025_report_contains_every_hypothesis_result_row (test_io.RenderMarkdownTests.test_fs025_report_contains_every_hypothesis_result_row) ... ok
+test_fs025_report_contains_witness_hash_and_status (test_io.RenderMarkdownTests.test_fs025_report_contains_witness_hash_and_status) ... ok
+test_fs025_report_marks_off_grid_rows (test_io.RenderMarkdownTests.test_fs025_report_marks_off_grid_rows) ... ok
+test_fs031_report_contains_continuity_steps (test_io.RenderMarkdownTests.test_fs031_report_contains_continuity_steps) ... ok
+test_invalid_input_report_keeps_witness_section_and_error (test_io.RenderMarkdownTests.test_invalid_input_report_keeps_witness_section_and_error) ... ok
+test_render_uses_analysis_dict_only (test_io.RenderMarkdownTests.test_render_uses_analysis_dict_only) ... ok
+test_report_carries_recomputation_note (test_io.RenderMarkdownTests.test_report_carries_recomputation_note) ... ok
+test_report_is_deterministic (test_io.RenderMarkdownTests.test_report_is_deterministic) ... ok
+test_report_matches_fresh_analysis_field_by_field (test_io.RenderMarkdownTests.test_report_matches_fresh_analysis_field_by_field) ... ok
+test_unambiguous_report_keeps_witness_section (test_io.RenderMarkdownTests.test_unambiguous_report_keeps_witness_section) ... ok
+test_float_smuggled_into_analysis_fails (test_io.VerifyHashTests.test_float_smuggled_into_analysis_fails) ... ok
+test_genuine_analysis_verifies (test_io.VerifyHashTests.test_genuine_analysis_verifies) ... ok
+test_missing_run_hash_fails (test_io.VerifyHashTests.test_missing_run_hash_fails) ... ok
+test_non_dict_analysis_fails (test_io.VerifyHashTests.test_non_dict_analysis_fails) ... ok
+test_tampered_fraction_fails (test_io.VerifyHashTests.test_tampered_fraction_fails) ... ok
+test_tampered_run_hash_fails (test_io.VerifyHashTests.test_tampered_run_hash_fails) ... ok
+test_tampered_witness_fails (test_io.VerifyHashTests.test_tampered_witness_fails) ... ok
+test_verify_round_trip_on_exported_texts (test_io.VerifyHashTests.test_verify_round_trip_on_exported_texts) ... ok
+test_verify_round_trip_rejects_tampered_analysis (test_io.VerifyHashTests.test_verify_round_trip_rejects_tampered_analysis) ... ok
+test_verify_round_trip_rejects_unparsable_input (test_io.VerifyHashTests.test_verify_round_trip_rejects_unparsable_input) ... ok
+test_wrong_scenario_fails (test_io.VerifyHashTests.test_wrong_scenario_fails) ... ok
+test_package_imports (test_skeleton.TestSkeleton.test_package_imports) ... ok
+test_user_value_status_frozen (test_skeleton.TestSkeleton.test_user_value_status_frozen) ... ok
+test_version_is_t001_skeleton (test_skeleton.TestSkeleton.test_version_is_t001_skeleton) ... ok
+test_ff_29_is_the_last_pair_label (test_timecode.Test5994FullFrameProfile.test_ff_29_is_the_last_pair_label) ... ok
+test_ff_30_to_59_rejected_as_full_frame_profile (test_timecode.Test5994FullFrameProfile.test_ff_30_to_59_rejected_as_full_frame_profile) ... ok
+test_2997_df_minute_boundary_is_consecutive (test_timecode.TestDropFrameBoundary.test_2997_df_minute_boundary_is_consecutive) ... ok
+test_2997_ndf_same_labels_are_three_apart (test_timecode.TestDropFrameBoundary.test_2997_ndf_same_labels_are_three_apart) ... ok
+test_5994_df_pair_minute_boundary (test_timecode.TestDropFrameBoundary.test_5994_df_pair_minute_boundary) ... ok
+test_df_second_minute_skip_count (test_timecode.TestDropFrameBoundary.test_df_second_minute_skip_count) ... ok
+test_df_ten_minute_boundary_is_legal_and_consecutive (test_timecode.TestDropFrameBoundary.test_df_ten_minute_boundary_is_legal_and_consecutive) ... ok
+test_same_labels_are_legal_in_ndf (test_timecode.TestIllegalDfLabels.test_same_labels_are_legal_in_ndf) ... ok
+test_skipped_labels_legal_at_ten_minute_marks (test_timecode.TestIllegalDfLabels.test_skipped_labels_legal_at_ten_minute_marks) ... ok
+test_skipped_labels_rejected_2997 (test_timecode.TestIllegalDfLabels.test_skipped_labels_rejected_2997) ... ok
+test_skipped_labels_rejected_5994_pair (test_timecode.TestIllegalDfLabels.test_skipped_labels_rejected_5994_pair) ... ok
+test_illegal_combination_rejected_by_parser (test_timecode.TestMalformedAndOutOfRange.test_illegal_combination_rejected_by_parser) ... ok
+test_malformed_labels (test_timecode.TestMalformedAndOutOfRange.test_malformed_labels) ... ok
+test_out_of_range_fields (test_timecode.TestMalformedAndOutOfRange.test_out_of_range_fields) ... ok
+test_separator_is_a_hint_not_a_verdict (test_timecode.TestMalformedAndOutOfRange.test_separator_is_a_hint_not_a_verdict) ... ok
+test_23976_vs_24_one_hour_divergence_section_7_1 (test_timecode.TestOneHour.test_23976_vs_24_one_hour_divergence_section_7_1) ... ok
+test_25_one_hour (test_timecode.TestOneHour.test_25_one_hour) ... ok
+test_2997_df_one_hour_section_7_2 (test_timecode.TestOneHour.test_2997_df_one_hour_section_7_2) ... ok
+test_5994_df_one_hour (test_timecode.TestOneHour.test_5994_df_one_hour) ... ok
+test_23976_ndf_one_second (test_timecode.TestOneSecondPerRate.test_23976_ndf_one_second) ... ok
+test_24_ndf_one_second (test_timecode.TestOneSecondPerRate.test_24_ndf_one_second) ... ok
+test_25_ndf_one_second (test_timecode.TestOneSecondPerRate.test_25_ndf_one_second) ... ok
+test_2997_ndf_one_second (test_timecode.TestOneSecondPerRate.test_2997_ndf_one_second) ... ok
+test_5994_ndf_pair_one_second (test_timecode.TestOneSecondPerRate.test_5994_ndf_pair_one_second) ... ok
+test_zero_label (test_timecode.TestOneSecondPerRate.test_zero_label) ... ok
+test_parsed_fields_are_exact_integers (test_timecode.TestReverseConversion.test_parsed_fields_are_exact_integers) ... ok
+test_reverse_illegal_combination_rejected (test_timecode.TestReverseConversion.test_reverse_illegal_combination_rejected) ... ok
+test_reverse_odd_5994_frame_is_pair_resolution_limit (test_timecode.TestReverseConversion.test_reverse_odd_5994_frame_is_pair_resolution_limit) ... ok
+test_reverse_rejects_negative_and_non_integer (test_timecode.TestReverseConversion.test_reverse_rejects_negative_and_non_integer) ... ok
+test_reverse_round_trip_all_profiles (test_timecode.TestReverseConversion.test_reverse_round_trip_all_profiles) ... ok
+test_reverse_uses_df_separator_and_ndf_separator (test_timecode.TestReverseConversion.test_reverse_uses_df_separator_and_ndf_separator) ... ok
+test_reverse_zero_and_boundaries (test_timecode.TestReverseConversion.test_reverse_zero_and_boundaries) ... ok
+test_5994_is_frame_pair_not_60_labels (test_timecode_rates.TestFiveExactProfiles.test_5994_is_frame_pair_not_60_labels) ... ok
+test_five_profiles_in_spec_order (test_timecode_rates.TestFiveExactProfiles.test_five_profiles_in_spec_order) ... ok
+test_lookup_by_display_name_fraction_and_pair (test_timecode_rates.TestFiveExactProfiles.test_lookup_by_display_name_fraction_and_pair) ... ok
+test_picture_rate_is_exact_fraction (test_timecode_rates.TestFiveExactProfiles.test_picture_rate_is_exact_fraction) ... ok
+test_profile_tuples_match_spec_section_5_1 (test_timecode_rates.TestFiveExactProfiles.test_profile_tuples_match_spec_section_5_1) ... ok
+test_profiles_are_frozen_dataclasses (test_timecode_rates.TestFiveExactProfiles.test_profiles_are_frozen_dataclasses) ... ok
+test_unknown_rate_is_rejected_not_approximated (test_timecode_rates.TestFiveExactProfiles.test_unknown_rate_is_rejected_not_approximated) ... ok
+test_rates_and_timecode_contain_no_float_call (test_timecode_rates.TestNoFloatInCore.test_rates_and_timecode_contain_no_float_call) ... ok
+test_exactly_seven_legal_combinations (test_timecode_rates.TestSevenLegalCombinations.test_exactly_seven_legal_combinations) ... ok
+test_illegal_df_combinations_rejected_not_rewritten (test_timecode_rates.TestSevenLegalCombinations.test_illegal_df_combinations_rejected_not_rewritten) ... ok
+test_is_legal_combination (test_timecode_rates.TestSevenLegalCombinations.test_is_legal_combination) ... ok
+test_legal_profile_returned_for_each_combination (test_timecode_rates.TestSevenLegalCombinations.test_legal_profile_returned_for_each_combination) ... ok
+test_unknown_mode_rejected (test_timecode_rates.TestSevenLegalCombinations.test_unknown_mode_rejected) ... ok
+test_accepts_enumeration_result_directly (test_witness.TestDeterminismAndExactness.test_accepts_enumeration_result_directly) ... ok
+test_accepts_hypothesis_list_directly (test_witness.TestDeterminismAndExactness.test_accepts_hypothesis_list_directly) ... ok
+test_no_inexact_decimal_truth_in_witness_source (test_witness.TestDeterminismAndExactness.test_no_inexact_decimal_truth_in_witness_source) ... ok
+test_repeated_analysis_is_identical (test_witness.TestDeterminismAndExactness.test_repeated_analysis_is_identical) ... ok
+test_witness_is_a_real_comparison_not_a_conversion (test_witness.TestDeterminismAndExactness.test_witness_is_a_real_comparison_not_a_conversion) ... ok
+test_df_ndf_one_hour (test_witness.TestDfVsNdf.test_df_ndf_one_hour) ... ok
+test_endpoint_witness (test_witness.TestEndpointDifference.test_endpoint_witness) ... ok
+test_endpoint_witness_59_94_pair_adds_two_frames (test_witness.TestEndpointDifference.test_endpoint_witness_59_94_pair_adds_two_frames) ... ok
+test_fractions_are_reduced (test_witness.TestFractionStr.test_fractions_are_reduced) ... ok
+test_integers_keep_denominator_one (test_witness.TestFractionStr.test_integers_keep_denominator_one) ... ok
+test_non_fraction_rejected (test_witness.TestFractionStr.test_non_fraction_rejected) ... ok
+test_all_witness_fixtures (test_witness.TestFrozenFixtures.test_all_witness_fixtures) ... ok
+test_fixture_set_is_complete (test_witness.TestFrozenFixtures.test_fixture_set_is_complete) ... ok
+test_both_one_hour_results (test_witness.TestHourDrift23976Vs24.test_both_one_hour_results) ... ok
+test_status_ambiguous_and_seven_hypotheses (test_witness.TestHourDrift23976Vs24.test_status_ambiguous_and_seven_hypotheses) ... ok
+test_witness_dict_matches_book_example_shape (test_witness.TestHourDrift23976Vs24.test_witness_dict_matches_book_example_shape) ... ok
+test_witness_is_the_book_example_pair (test_witness.TestHourDrift23976Vs24.test_witness_is_the_book_example_pair) ... ok
+test_df_hypothesis_excluded_ndf_survives (test_witness.TestHypothesisExclusion.test_df_hypothesis_excluded_ndf_survives) ... ok
+test_evaluate_hypothesis_strict_raises (test_witness.TestHypothesisExclusion.test_evaluate_hypothesis_strict_raises) ... ok
+test_determine_status_requires_a_result (test_witness.TestMalformedInputs.test_determine_status_requires_a_result) ... ok
+test_find_witness_requires_matching_segment_counts (test_witness.TestMalformedInputs.test_find_witness_requires_matching_segment_counts) ... ok
+test_find_witness_with_fewer_than_two_returns_none (test_witness.TestMalformedInputs.test_find_witness_with_fewer_than_two_returns_none) ... ok
+test_segment_missing_id (test_witness.TestMalformedInputs.test_segment_missing_id) ... ok
+test_segment_missing_source_out (test_witness.TestMalformedInputs.test_segment_missing_source_out) ... ok
+test_segment_not_a_dict (test_witness.TestMalformedInputs.test_segment_not_a_dict) ... ok
+test_segments_none (test_witness.TestMalformedInputs.test_segments_none) ... ok
+test_500_segments_is_allowed (test_witness.TestNoValidAndInvalidInput.test_500_segments_is_allowed) ... ok
+test_59_94_full_frame_label_is_invalid_input (test_witness.TestNoValidAndInvalidInput.test_59_94_full_frame_label_is_invalid_input) ... ok
+test_all_hypotheses_fail_is_invalid_input (test_witness.TestNoValidAndInvalidInput.test_all_hypotheses_fail_is_invalid_input) ... ok
+test_declaration_conflict (test_witness.TestNoValidAndInvalidInput.test_declaration_conflict) ... ok
+test_missing_target_rate_raises (test_witness.TestNoValidAndInvalidInput.test_missing_target_rate_raises) ... ok
+test_segment_limit_is_bounded_incomplete (test_witness.TestNoValidAndInvalidInput.test_segment_limit_is_bounded_incomplete) ... ok
+test_unsupported_target_rate_raises (test_witness.TestNoValidAndInvalidInput.test_unsupported_target_rate_raises) ... ok
+test_off_grid_boundary_is_exact (test_witness.TestOffGridSingleHypothesis.test_off_grid_boundary_is_exact) ... ok
+test_determine_status_directly (test_witness.TestResultAgreementIsUnambiguous.test_determine_status_directly) ... ok
+test_df_ndf_agree_within_first_minute (test_witness.TestResultAgreementIsUnambiguous.test_df_ndf_agree_within_first_minute) ... ok
+test_rate_candidates_agree_on_zero_length_timeline (test_witness.TestResultAgreementIsUnambiguous.test_rate_candidates_agree_on_zero_length_timeline) ... ok
+test_single_hypothesis_never_ambiguous (test_witness.TestResultAgreementIsUnambiguous.test_single_hypothesis_never_ambiguous) ... ok
+test_first_segment_agrees_second_diverges (test_witness.TestShortestPrefix.test_first_segment_agrees_second_diverges) ... ok
+test_lexicographic_pair_wins_at_same_prefix (test_witness.TestShortestPrefix.test_lexicographic_pair_wins_at_same_prefix) ... ok
+test_shortest_prefix_beats_later_pair (test_witness.TestShortestPrefix.test_shortest_prefix_beats_later_pair) ... ok
+test_boundaries_agree_source_frames_differ (test_witness.TestSourceFrameOnlyDivergence.test_boundaries_agree_source_frames_differ) ... ok
+test_subframe_token_constant (test_witness.TestSubframeDivergence.test_subframe_token_constant) ... ok
+test_subframe_witness (test_witness.TestSubframeDivergence.test_subframe_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 398 tests in 2.611s
+
+OK

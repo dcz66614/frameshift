@@ -1,0 +1,62 @@
+case,run,ms,detail
+fixtures_40,FS-001,0.464,analyze() once
+fixtures_40,FS-002,0.263,analyze() once
+fixtures_40,FS-003,0.225,analyze() once
+fixtures_40,FS-004,0.172,analyze() once
+fixtures_40,FS-005,0.179,analyze() once
+fixtures_40,FS-006,0.157,analyze() once
+fixtures_40,FS-007,0.181,analyze() once
+fixtures_40,FS-008,0.151,analyze() once
+fixtures_40,FS-009,0.143,analyze() once
+fixtures_40,FS-010,0.147,analyze() once
+fixtures_40,FS-011,0.158,analyze() once
+fixtures_40,FS-012,0.208,analyze() once
+fixtures_40,FS-013,0.115,analyze() once
+fixtures_40,FS-014,0.158,analyze() once
+fixtures_40,FS-015,0.101,analyze() once
+fixtures_40,FS-016,0.144,analyze() once
+fixtures_40,FS-017,0.114,analyze() once
+fixtures_40,FS-018,0.090,analyze() once
+fixtures_40,FS-019,0.076,analyze() once
+fixtures_40,FS-020,0.157,analyze() once
+fixtures_40,FS-021,0.144,analyze() once
+fixtures_40,FS-022,0.139,analyze() once
+fixtures_40,FS-023,0.124,analyze() once
+fixtures_40,FS-024,0.103,analyze() once
+fixtures_40,FS-025,0.679,analyze() once
+fixtures_40,FS-026,0.279,analyze() once
+fixtures_40,FS-027,0.247,analyze() once
+fixtures_40,FS-028,0.358,analyze() once
+fixtures_40,FS-029,0.155,analyze() once
+fixtures_40,FS-030,0.207,analyze() once
+fixtures_40,FS-031,0.282,analyze() once
+fixtures_40,FS-032,0.240,analyze() once
+fixtures_40,FS-033,0.230,analyze() once
+fixtures_40,FS-034,0.183,analyze() once
+fixtures_40,FS-035,0.181,analyze() once
+fixtures_40,FS-036,0.197,analyze() once
+fixtures_40,FS-037,0.143,analyze() once
+fixtures_40,FS-038,0.140,analyze() once
+fixtures_40,FS-039,0.110,analyze() once
+fixtures_40,FS-040,1.702,analyze() once
+stress_500seg_14hyp,run01,228.743,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run02,220.899,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run03,225.951,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run04,218.109,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run05,218.443,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run06,225.409,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run07,225.519,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run08,232.058,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run09,220.394,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run10,233.180,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run11,226.255,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run12,297.476,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run13,227.734,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run14,235.167,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run15,225.545,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run16,218.928,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run17,224.499,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run18,217.726,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run19,248.589,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run20,261.704,analyze() 500 segments, 14 hypotheses
+stress_500seg_14hyp,run21,229.977,analyze() 500 segments, 14 hypotheses

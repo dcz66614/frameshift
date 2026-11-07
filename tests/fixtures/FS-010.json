@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-010",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 DF one hour",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "01:00:00:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 107892,
+            "picture_frames": 107892,
+            "duration_seconds": "8999991/2500",
+            "cumulative_target_boundary": "107892/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 107892,
+        "total_duration_seconds": "8999991/2500",
+        "final_target_boundary": "107892/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "PROJECT_BOOK §7.2: 107,892 frames (nominal 108000 - skipped 2*(60-6)=108); duration 107892*1001/30000=8999991/2500 s."
+}

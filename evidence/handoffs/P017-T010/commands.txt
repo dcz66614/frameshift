@@ -1,0 +1,7 @@
+# P017-T010 acceptance commands (run in /home/hatch/workspace/p017-frameshift)
+# 1. Web acceptance (typecheck + test + build), stdout->stdout.log, stderr->stderr.log:
+cd web && npm run typecheck && npm run test && npm run build
+# 2. Python full regression:
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python
+# 3. Keyboard E2E + screenshots (self-starts Python server + headless Chromium, stops both):
+node web/tests/e2e-keyboard.mjs evidence/handoffs/P017-T010/screenshots evidence/handoffs/P017-T010/e2e-keyboard.log

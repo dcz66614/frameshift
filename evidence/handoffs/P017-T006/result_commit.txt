@@ -1,0 +1,2 @@
+21c6fa35da1cbf62154b2b3b6f4117613a05504f
+# T006 work commit (implementation, tests, evidence). Final HEAD is the follow-up packaging commit that adds only this file; see HANDOFF.md "结果 commit 说明".

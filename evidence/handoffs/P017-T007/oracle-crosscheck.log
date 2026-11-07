@@ -1,0 +1,41 @@
+FS-001: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-002: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-003: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-004: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-005: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-006: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-007: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-008: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-009: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-010: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-011: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-012: PASS status=INVALID_INPUT count=0 witness=null
+FS-013: PASS status=INVALID_INPUT count=0 witness=null
+FS-014: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-015: PASS status=INVALID_INPUT count=0 witness=null
+FS-016: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-017: PASS status=NO_VALID_HYPOTHESIS count=0 witness=null
+FS-018: PASS status=NO_VALID_HYPOTHESIS count=0 witness=null
+FS-019: PASS status=NO_VALID_HYPOTHESIS count=0 witness=null
+FS-020: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-021: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-022: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-023: PASS status=INVALID_INPUT count=0 witness=null
+FS-024: PASS status=INVALID_INPUT count=0 witness=null
+FS-025: PASS status=AMBIGUOUS count=7 witness={"prefix_segment_count": 1, "segment_id": "C001", "hypothesis_a": "24/1|NDF|HALF_OPEN", "hypothesis_b": "24000/1001|NDF|HALF_OPEN", "timeline_boundary_a": "86400000/1001", "timeline_boundary_b": "86400/1", "delta_target_frames": "86400/1001", "first_different_picture_frame": 86313, "subframe_boundary_divergence": false}
+FS-026: PASS status=AMBIGUOUS count=2 witness={"prefix_segment_count": 1, "segment_id": "C001", "hypothesis_a": "30000/1001|DF|HALF_OPEN", "hypothesis_b": "30000/1001|NDF|HALF_OPEN", "timeline_boundary_a": "107892/1", "timeline_boundary_b": "108000/1", "delta_target_frames": "108/1", "first_different_picture_frame": 107892, "subframe_boundary_divergence": false}
+FS-027: PASS status=AMBIGUOUS count=2 witness={"prefix_segment_count": 1, "segment_id": "C001", "hypothesis_a": "30000/1001|NDF|CLOSED", "hypothesis_b": "30000/1001|NDF|HALF_OPEN", "timeline_boundary_a": "51/1", "timeline_boundary_b": "50/1", "delta_target_frames": "1/1", "first_different_picture_frame": 50, "subframe_boundary_divergence": false}
+FS-028: PASS status=AMBIGUOUS count=2 witness={"prefix_segment_count": 2, "segment_id": "C002", "hypothesis_a": "30000/1001|DF|HALF_OPEN", "hypothesis_b": "30000/1001|NDF|HALF_OPEN", "timeline_boundary_a": "2698/1", "timeline_boundary_b": "2700/1", "delta_target_frames": "2/1", "first_different_picture_frame": 2698, "subframe_boundary_divergence": false}
+FS-029: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-030: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-031: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-032: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-033: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-034: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-035: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-036: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-037: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-038: PASS status=UNAMBIGUOUS_WITHIN_MODEL count=1 witness=null
+FS-039: PASS status=INVALID_INPUT count=0 witness=null
+FS-040: PASS status=BOUNDED_INCOMPLETE count=0 witness=null
+oracle-crosscheck: 40/40 witness fixtures pass

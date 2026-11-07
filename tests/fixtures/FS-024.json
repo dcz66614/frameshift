@@ -1,0 +1,31 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-024",
+  "source_kind": "AI_GENERATED",
+  "title": "reversed interval",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:05:00",
+      "source_out": "00:00:03:10"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "INVALID_INPUT",
+    "hypothesis_count": 0,
+    "hypothesis_ids": [],
+    "results": {},
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": "INVALID_INTERVAL"
+  },
+  "notes": "§4.5: negative length -> INVALID_INTERVAL."
+}

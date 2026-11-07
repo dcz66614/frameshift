@@ -1,0 +1,8 @@
+{
+  "task": "P017-T010",
+  "web_typecheck": "pass",
+  "web_tests": {"files": 2, "tests": 15, "passed": 15, "failed": 0, "detail": "smoke 1/1, ui 14/14"},
+  "web_build": "pass (vite 7.3.7, 38 modules, dist/assets/index-P8cfK4rl.js 255.69 kB, index-DmFhrijv.css 4.60 kB)",
+  "python_regression": {"ran": 346, "passed": 346, "failed": 0},
+  "keyboard_e2e": {"checks": 20, "passed": 20, "failed": 0, "external_network_requests": 0}
+}

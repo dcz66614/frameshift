@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-016",
+  "source_kind": "AI_GENERATED",
+  "title": "59.94 pair DF minute 10 frame 00 legal",
+  "declarations": {
+    "source_rate_hint": "60000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "60000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:10:00:00",
+      "source_out": "00:10:00:01"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "60000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "60000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 35964,
+            "source_out_picture_frame": 35966,
+            "picture_frames": 2,
+            "duration_seconds": "1001/30000",
+            "cumulative_target_boundary": "2/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 2,
+        "total_duration_seconds": "1001/30000",
+        "final_target_boundary": "2/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "Hand: label 17982 x 2 = 35964 pictures; one pair label = 2 frames, 2*1001/60000=1001/30000 s."
+}

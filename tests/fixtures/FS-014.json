@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-014",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 DF minute 10 frame 00 legal",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:10:00:00",
+      "source_out": "00:10:00:01"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 17982,
+            "source_out_picture_frame": 17983,
+            "picture_frames": 1,
+            "duration_seconds": "1001/30000",
+            "cumulative_target_boundary": "1/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 1,
+        "total_duration_seconds": "1001/30000",
+        "final_target_boundary": "1/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§5.3 ten-minute exception: nominal 18000 - skipped 2*(10-1)=18 -> label 17982, 1 frame."
+}

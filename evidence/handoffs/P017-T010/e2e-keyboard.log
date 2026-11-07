@@ -1,0 +1,27 @@
+server up: /api/health OK
+PASS  page loads with status bar
+PASS  offline status shown in text — 离线（本地 loopback API，无外部请求）
+PASS  Tab moves keyboard focus to the next preset button
+PASS  keyboard focus lands on FS-031 preset button
+PASS  Space on preset loads FS-031 JSON into textarea
+PASS  Space on preset loads FS-025 JSON into textarea
+PASS  FS-025 analysis returns AMBIGUOUS — AMBIGUOUS —— 仍有多个合法解释，且它们给出的帧位置或时间线边界不同。FrameShift 不猜测、不推荐“最可能”的一个，也不自动修复输入。场景 F
+PASS  witness boundary A is the exact fraction 86400000/1001
+PASS  witness boundary B is the exact fraction 86400/1
+PASS  witness delta is the exact fraction 86400/1001
+PASS  witness first different picture frame is 86313
+PASS  hypothesis count is 7
+PASS  run hash is shown
+screenshot: fs025-ambiguous-wide.png
+PASS  Space on hypothesis button switches the timeline to it — 当前假设：24（24/1） | NDF | 半开
+PASS  Ctrl+Enter in textarea re-runs the analysis
+PASS  FS-031 continuity classification is LABEL_SKIP_ONLY — got LABEL_SKIP_ONLY
+screenshot: fs-031-wide.png
+PASS  FS-032 continuity classification is ACTUAL_FRAME_GAP — got ACTUAL_FRAME_GAP
+screenshot: fs-032-wide.png
+PASS  narrow view still shows the exact witness delta
+PASS  narrow view still shows the exact boundary fraction
+screenshot: fs025-ambiguous-narrow.png
+PASS  zero external network requests during the whole E2E run — 10 requests, all 127.0.0.1:8765
+
+E2E summary: 20/20 checks passed

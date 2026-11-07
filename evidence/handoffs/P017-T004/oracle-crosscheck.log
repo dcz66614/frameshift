@@ -1,0 +1,11 @@
+IV-001 PASS (oracle==expected)
+IV-002 PASS (oracle==expected)
+IV-003 PASS (oracle==expected)
+IV-004 PASS (oracle==expected)
+IV-005 PASS (oracle==expected)
+IV-006 PASS (oracle==expected)
+IV-007 PASS (oracle==expected)
+IV-008 PASS (oracle==expected)
+IV-009 PASS (oracle==expected)
+IV-010 PASS (oracle==expected)
+oracle-crosscheck: 10/10 IV fixtures pass

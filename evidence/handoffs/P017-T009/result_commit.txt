@@ -1,0 +1,2 @@
+51b9c916f06cf57724b5462308e27699ca35c10d
+# T009 work commit (parent of the packing commit HEAD). Packing commit records this hash; see HANDOFF.md "结果 commit 说明".

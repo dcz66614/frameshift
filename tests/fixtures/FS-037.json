@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-037",
+  "source_kind": "AI_GENERATED",
+  "title": "source/target different rates, exact fraction",
+  "declarations": {
+    "source_rate_hint": "25/1",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "00:00:01:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "25/1|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "25/1|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 25,
+            "picture_frames": 25,
+            "duration_seconds": "1/1",
+            "cumulative_target_boundary": "30000/1001",
+            "off_grid": true
+          }
+        ],
+        "total_picture_frames": 25,
+        "total_duration_seconds": "1/1",
+        "final_target_boundary": "30000/1001"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "Hand: 25 frames at 25 fps = 1 s; target 30000/1001 -> 30000/1001, OFF_GRID."
+}

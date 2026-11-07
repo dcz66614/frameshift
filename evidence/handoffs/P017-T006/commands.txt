@@ -1,0 +1,4 @@
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_hypotheses*.py" -v
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+PYTHONPATH=src_py python3 evidence/handoffs/P017-T006/oracle-crosscheck.py
+PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle

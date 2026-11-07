@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "IV-007",
+  "source_kind": "AI_GENERATED",
+  "title": "23.976 NDF CLOSED one hour",
+  "declarations": {
+    "source_rate_hint": "24000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "CLOSED",
+    "target_timeline_rate": "24000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "01:00:00:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "24000/1001|NDF|CLOSED"
+    ],
+    "results": {
+      "24000/1001|NDF|CLOSED": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 86400,
+            "picture_frames": 86401,
+            "duration_seconds": "86487401/24000",
+            "cumulative_target_boundary": "86401/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 86401,
+        "total_duration_seconds": "86487401/24000",
+        "final_target_boundary": "86401/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "\u00a77.1 + \u00a74.5: CLOSED one hour = 86400 + 1 = 86401 picture frames; 86401*1001/24000=86487401/24000 s."
+}

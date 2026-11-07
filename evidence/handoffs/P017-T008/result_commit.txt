@@ -1,0 +1,3 @@
+48b178c5474995dad3c29556159b24b24940e058
+# T008 work commit (see git log; this file's commit is the packing commit below)
+# packing commit: T008: record result commit hash

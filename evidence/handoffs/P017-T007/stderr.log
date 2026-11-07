@@ -1,0 +1,49 @@
+test_accepts_enumeration_result_directly (test_witness.TestDeterminismAndExactness.test_accepts_enumeration_result_directly) ... ok
+test_accepts_hypothesis_list_directly (test_witness.TestDeterminismAndExactness.test_accepts_hypothesis_list_directly) ... ok
+test_no_inexact_decimal_truth_in_witness_source (test_witness.TestDeterminismAndExactness.test_no_inexact_decimal_truth_in_witness_source) ... ok
+test_repeated_analysis_is_identical (test_witness.TestDeterminismAndExactness.test_repeated_analysis_is_identical) ... ok
+test_witness_is_a_real_comparison_not_a_conversion (test_witness.TestDeterminismAndExactness.test_witness_is_a_real_comparison_not_a_conversion) ... ok
+test_df_ndf_one_hour (test_witness.TestDfVsNdf.test_df_ndf_one_hour) ... ok
+test_endpoint_witness (test_witness.TestEndpointDifference.test_endpoint_witness) ... ok
+test_endpoint_witness_59_94_pair_adds_two_frames (test_witness.TestEndpointDifference.test_endpoint_witness_59_94_pair_adds_two_frames) ... ok
+test_fractions_are_reduced (test_witness.TestFractionStr.test_fractions_are_reduced) ... ok
+test_integers_keep_denominator_one (test_witness.TestFractionStr.test_integers_keep_denominator_one) ... ok
+test_non_fraction_rejected (test_witness.TestFractionStr.test_non_fraction_rejected) ... ok
+test_all_witness_fixtures (test_witness.TestFrozenFixtures.test_all_witness_fixtures) ... ok
+test_fixture_set_is_complete (test_witness.TestFrozenFixtures.test_fixture_set_is_complete) ... ok
+test_both_one_hour_results (test_witness.TestHourDrift23976Vs24.test_both_one_hour_results) ... ok
+test_status_ambiguous_and_seven_hypotheses (test_witness.TestHourDrift23976Vs24.test_status_ambiguous_and_seven_hypotheses) ... ok
+test_witness_dict_matches_book_example_shape (test_witness.TestHourDrift23976Vs24.test_witness_dict_matches_book_example_shape) ... ok
+test_witness_is_the_book_example_pair (test_witness.TestHourDrift23976Vs24.test_witness_is_the_book_example_pair) ... ok
+test_df_hypothesis_excluded_ndf_survives (test_witness.TestHypothesisExclusion.test_df_hypothesis_excluded_ndf_survives) ... ok
+test_evaluate_hypothesis_strict_raises (test_witness.TestHypothesisExclusion.test_evaluate_hypothesis_strict_raises) ... ok
+test_determine_status_requires_a_result (test_witness.TestMalformedInputs.test_determine_status_requires_a_result) ... ok
+test_find_witness_requires_matching_segment_counts (test_witness.TestMalformedInputs.test_find_witness_requires_matching_segment_counts) ... ok
+test_find_witness_with_fewer_than_two_returns_none (test_witness.TestMalformedInputs.test_find_witness_with_fewer_than_two_returns_none) ... ok
+test_segment_missing_id (test_witness.TestMalformedInputs.test_segment_missing_id) ... ok
+test_segment_missing_source_out (test_witness.TestMalformedInputs.test_segment_missing_source_out) ... ok
+test_segment_not_a_dict (test_witness.TestMalformedInputs.test_segment_not_a_dict) ... ok
+test_segments_none (test_witness.TestMalformedInputs.test_segments_none) ... ok
+test_500_segments_is_allowed (test_witness.TestNoValidAndInvalidInput.test_500_segments_is_allowed) ... ok
+test_59_94_full_frame_label_is_invalid_input (test_witness.TestNoValidAndInvalidInput.test_59_94_full_frame_label_is_invalid_input) ... ok
+test_all_hypotheses_fail_is_invalid_input (test_witness.TestNoValidAndInvalidInput.test_all_hypotheses_fail_is_invalid_input) ... ok
+test_declaration_conflict (test_witness.TestNoValidAndInvalidInput.test_declaration_conflict) ... ok
+test_missing_target_rate_raises (test_witness.TestNoValidAndInvalidInput.test_missing_target_rate_raises) ... ok
+test_segment_limit_is_bounded_incomplete (test_witness.TestNoValidAndInvalidInput.test_segment_limit_is_bounded_incomplete) ... ok
+test_unsupported_target_rate_raises (test_witness.TestNoValidAndInvalidInput.test_unsupported_target_rate_raises) ... ok
+test_off_grid_boundary_is_exact (test_witness.TestOffGridSingleHypothesis.test_off_grid_boundary_is_exact) ... ok
+test_determine_status_directly (test_witness.TestResultAgreementIsUnambiguous.test_determine_status_directly) ... ok
+test_df_ndf_agree_within_first_minute (test_witness.TestResultAgreementIsUnambiguous.test_df_ndf_agree_within_first_minute) ... ok
+test_rate_candidates_agree_on_zero_length_timeline (test_witness.TestResultAgreementIsUnambiguous.test_rate_candidates_agree_on_zero_length_timeline) ... ok
+test_single_hypothesis_never_ambiguous (test_witness.TestResultAgreementIsUnambiguous.test_single_hypothesis_never_ambiguous) ... ok
+test_first_segment_agrees_second_diverges (test_witness.TestShortestPrefix.test_first_segment_agrees_second_diverges) ... ok
+test_lexicographic_pair_wins_at_same_prefix (test_witness.TestShortestPrefix.test_lexicographic_pair_wins_at_same_prefix) ... ok
+test_shortest_prefix_beats_later_pair (test_witness.TestShortestPrefix.test_shortest_prefix_beats_later_pair) ... ok
+test_boundaries_agree_source_frames_differ (test_witness.TestSourceFrameOnlyDivergence.test_boundaries_agree_source_frames_differ) ... ok
+test_subframe_token_constant (test_witness.TestSubframeDivergence.test_subframe_token_constant) ... ok
+test_subframe_witness (test_witness.TestSubframeDivergence.test_subframe_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.035s
+
+OK

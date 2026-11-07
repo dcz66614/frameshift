@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "IV-005",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 DF HALF_OPEN across minute boundary",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:59;29",
+      "source_out": "00:01:00;02"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 1799,
+            "source_out_picture_frame": 1800,
+            "picture_frames": 1,
+            "duration_seconds": "1001/30000",
+            "cumulative_target_boundary": "1/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 1,
+        "total_duration_seconds": "1001/30000",
+        "final_target_boundary": "1/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "\u00a74.4/\u00a75.7: DF label skip only; HALF_OPEN 1 address unit = 1 picture frame."
+}

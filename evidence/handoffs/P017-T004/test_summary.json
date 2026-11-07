@@ -1,0 +1,39 @@
+{
+  "task": "P017-T004",
+  "base_commit": "dbeebadda1e70e8580c9a38e908f712dee26a57f",
+  "acceptance": {
+    "test_intervals": {
+      "command": "PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p \"test_intervals*.py\" -v",
+      "ran": 28,
+      "passed": 28,
+      "exit_code": 0
+    },
+    "full_suite": {
+      "command": "PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v",
+      "ran": 76,
+      "passed": 76,
+      "s0_tests_still_passing": 48,
+      "exit_code": 0
+    },
+    "oracle_crosscheck": {
+      "command": "PYTHONPATH=src_py python3 evidence/handoffs/P017-T004/oracle-crosscheck.py",
+      "passed": "10/10",
+      "exit_code": 0
+    },
+    "verify_fixtures": {
+      "command": "PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle",
+      "passed": "40/40",
+      "exit_code": 0
+    }
+  },
+  "key_evidence": {
+    "half_open_100_150_address_units": 50,
+    "closed_100_150_address_units": 51,
+    "half_open_100_150_2997_picture_frames": 50,
+    "closed_100_150_2997_picture_frames": 51,
+    "half_open_100_150_5994_pair_picture_frames": 100,
+    "closed_100_150_5994_pair_picture_frames": 102
+  },
+  "user_value_status": "USER_VALUE_NOT_MEASURED",
+  "human_participants": 0
+}

@@ -1,0 +1,4 @@
+
+> frameshift-web@0.3.0-t011 typecheck
+> tsc -b --noEmit
+

@@ -1,0 +1,22 @@
+{
+  "spec": "web/tests/e2e/full-flow.e2e.ts",
+  "plan_step": 10,
+  "base_url": "http://127.0.0.1:8765",
+  "total_requests": 12,
+  "external_requests": [],
+  "external_request_count": 0,
+  "requests": [
+    "http://127.0.0.1:8765/",
+    "http://127.0.0.1:8765/assets/index-DiiNMaeI.js",
+    "http://127.0.0.1:8765/assets/index-DmFhrijv.css",
+    "http://127.0.0.1:8765/api/health",
+    "http://127.0.0.1:8765/api/rates",
+    "http://127.0.0.1:8765/api/analyze",
+    "http://127.0.0.1:8765/api/analyze",
+    "http://127.0.0.1:8765/api/analyze",
+    "http://127.0.0.1:8765/api/export",
+    "http://127.0.0.1:8765/api/export?format=markdown",
+    "http://127.0.0.1:8765/api/export",
+    "http://127.0.0.1:8765/api/analyze"
+  ]
+}

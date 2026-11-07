@@ -1,0 +1,67 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-031",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 DF label skip only",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:59;29",
+      "source_out": "00:01:00;02"
+    }
+  ],
+  "continuity_assertions": [
+    {
+      "id": "A001",
+      "from_timecode": "00:00:59;29",
+      "to_timecode": "00:01:00;02",
+      "expected_picture_frame_step": 1
+    }
+  ],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 1799,
+            "source_out_picture_frame": 1800,
+            "picture_frames": 1,
+            "duration_seconds": "1001/30000",
+            "cumulative_target_boundary": "1/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 1,
+        "total_duration_seconds": "1001/30000",
+        "final_target_boundary": "1/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [
+      {
+        "id": "A001",
+        "hypothesis_id": "30000/1001|DF|HALF_OPEN",
+        "classification": "LABEL_SKIP_ONLY",
+        "actual_picture_frame_step": 1,
+        "expected_picture_frame_step": 1,
+        "missing_picture_frames": 0,
+        "label_skip_labels": 2
+      }
+    ],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§5.7: 00:00:59;29 -> 00:01:00;02, actual 1, expected 1, 2 labels skipped -> LABEL_SKIP_ONLY."
+}

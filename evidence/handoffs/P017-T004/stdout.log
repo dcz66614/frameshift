@@ -1,0 +1,5 @@
+=== CMD 1: PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_intervals*.py" -v ===
+EXIT_CMD1=0
+
+=== CMD 2: PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v ===
+EXIT_CMD2=0

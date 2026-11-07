@@ -1,0 +1,36 @@
+# SHA-256 of the T004 work files (source, fixtures, tests, docs, handoff evidence).
+# Excludes this file itself (self-reference) and this handoff dir's
+# HANDOFF.md and result_commit.txt: their content records the result
+# commit hash, filled in after the commit (see HANDOFF.md '结果 commit 说明');
+# hashes below were computed over the staged content at commit time.
+#
+7e19dc8433a61f663589130745135373e2f8d65c5df25e05c8816c00f359f775  README.md
+63fc52ae95857322c42ef196b46bd16e857cd61b1d6c0106a332943ec91c86f2  evidence/environment/ADR-T004.md
+bee8ec9c32edee5f8bd44c4d7bdcdac3a2ce8b763b7793c571f3bc6363a6f437  evidence/environment/environment.md
+be845b72c5908834e8b082440b71bb54e144fe95554c972a9912cccf52cd50ae  evidence/handoffs/P017-T004/TASK_ID.txt
+2dc514ed76499503f8fec4f4efbc2d93e9bc94ee202596bb21f23b7cf7883741  evidence/handoffs/P017-T004/base_commit.txt
+24adecb6bd58f92100cc245a57560d42d5022f28db84d2bae8d2032c346c6176  evidence/handoffs/P017-T004/changed_files.txt
+4c68720506e85b078d801e850e9012202579316694b98986a49ce054b715880f  evidence/handoffs/P017-T004/commands.txt
+74b8b998016d8a986b5275e3a4f4db66d117ecc8b4df834ce58a75a783e2ecbc  evidence/handoffs/P017-T004/exit_codes.txt
+b601dfd05dda6ab123fcd4876093a1bdab9eb56183e097253ea1c4afa695b027  evidence/handoffs/P017-T004/known_limits.md
+8a7d3380699f0b2fc45e85257614394ed622cfaae44dafc0d88c617921aa184f  evidence/handoffs/P017-T004/oracle-crosscheck.log
+8aec74f0427a0a550364b113c74883da96043042adf359869f9dab2b73ccd741  evidence/handoffs/P017-T004/oracle-crosscheck.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/handoffs/P017-T004/oracle-crosscheck.stderr.log
+2f73e9e45cf528c7fd308bada4de87e569746cf1d0127a633eede494e6afcfee  evidence/handoffs/P017-T004/stderr.log
+7b2d8ec127aabbdb806a4d33706a9f4e860fce5b7f91b0a57f86ec776eeeaf19  evidence/handoffs/P017-T004/stdout.log
+e425711539716dfd4b8f1f7edde41d0b25abf038401513424f8517cfc88dafdd  evidence/handoffs/P017-T004/test_summary.json
+630f2d48aac7bb67803175bbc45f0847152e9fe4dd30965233d3092a6b506749  evidence/handoffs/P017-T004/verify-fixtures.log
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/handoffs/P017-T004/verify-fixtures.stderr.log
+0f919a571dcf4a75590195fc86b7bfdd47381800d9aa0902d31ef170ff21bf3a  src_py/frameshift/intervals.py
+13d608ce777d7c93217ce3551f979331b5d6e48f0244f6bd04307e06d61586d2  tests/fixtures/intervals/IV-001.json
+d1f6aeffc38a0254f48a725969d4f6ea257a1fa3c38e36f4cf767ac559727d0d  tests/fixtures/intervals/IV-002.json
+356a881a083e331f6abe91e0538949eb07418274292f2ee94aa9c819e23d510f  tests/fixtures/intervals/IV-003.json
+875bd6e23f197e15c12adb800f431de8bfe233537ec30c61520f45c8248c477e  tests/fixtures/intervals/IV-004.json
+60e6c72c4f2613c82875eec6091ab2f8800868f3f8a79f6e927c71de07a7c35a  tests/fixtures/intervals/IV-005.json
+3e9c0632e2d0196a333da9023e26c2b837313e6fa35943cdc254d05f515732fa  tests/fixtures/intervals/IV-006.json
+7a96bda224cbfdb49a158241f6f7519ba3aa9ec32f239f4c60ec4484db80c585  tests/fixtures/intervals/IV-007.json
+a988193f3c28976337c5a2eefc68a43324f0684057ca69a1d7000f7f9dfffeca  tests/fixtures/intervals/IV-008.json
+cae1a8a5a35e8e551d3086fa6fedf9f67e6102015cc0000cb0fa877a8e39deca  tests/fixtures/intervals/IV-009.json
+06bf2266e1fd18c294404c9ebb8513b4e40b510ea0987251451c069c816c6cba  tests/fixtures/intervals/IV-010.json
+cc89fe568cf27883a44fb42b903352aa574b12ab12e7cccfcf48ed31806374f7  tests/python/test_intervals.py
+23dd3ba626f77ffb46552f86ec9b5d1b03cdc5de77de9ee7fcfa7b66d0855052  tests/python/test_intervals_fixtures.py

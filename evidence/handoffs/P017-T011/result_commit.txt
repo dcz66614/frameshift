@@ -1,0 +1,4 @@
+2ef1f3fc52f66170dd9a98a410bc39e47f5a8353
+# T011 result commit (work commit; final HEAD is the packing commit below)
+# work commit: 2ef1f3fc52f66170dd9a98a410bc39e47f5a8353
+# packing commit: (this file is added by the packing commit; see git log)

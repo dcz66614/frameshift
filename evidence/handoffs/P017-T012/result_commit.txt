@@ -1,0 +1,3 @@
+af1961fa0a0cb1c5b01c6be7b2ee0b153a4a2f13
+# T012 work commit (full implementation + evidence). Packing commit (HEAD) only adds this file and changed_files.txt; see HANDOFF.md "结果 commit 说明".
+# Base commit: 8070fb162a09153d7f1b5224d76d46bcf186e4ee

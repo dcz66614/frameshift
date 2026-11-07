@@ -1,0 +1,8 @@
+FS-030: 00:00:00:00 -> 00:00:00:01 expected 1 PASS [RESOLUTION_INSUFFICIENT, actual 2, missing None, label_skip 0] (python==oracle==expected)
+FS-031: 00:00:59;29 -> 00:01:00;02 expected 1 PASS [LABEL_SKIP_ONLY, actual 1, missing 0, label_skip 2] (python==oracle==expected)
+FS-032: 00:00:59;29 -> 00:01:00;03 expected 1 PASS [ACTUAL_FRAME_GAP, actual 2, missing 1, label_skip 2] (python==oracle==expected)
+FS-033: 00:00:59;29 -> 00:01:00;02 expected 2 PASS [LABEL_SKIP_ONLY, actual 2, missing 0, label_skip 2] (python==oracle==expected)
+FS-034: 00:00:59;29 -> 00:01:00;03 expected 2 PASS [ACTUAL_FRAME_GAP, actual 4, missing 2, label_skip 2] (python==oracle==expected)
+FS-035: 00:00:00:10 -> 00:00:00:11 expected 1 PASS [CONTIGUOUS, actual 1, missing 0, label_skip 0] (python==oracle==expected)
+FS-036: 00:00:00:11 -> 00:00:00:10 expected 1 PASS [DUPLICATE_OR_REVERSED, actual -1, missing -2, label_skip 0] (python==oracle==expected)
+oracle-crosscheck: 7/7 continuity fixtures pass

@@ -1,0 +1,31 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-013",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 DF minute 1 frame 01 illegal",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:01:00:01",
+      "source_out": "00:01:00:10"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "INVALID_INPUT",
+    "hypothesis_count": 0,
+    "hypothesis_ids": [],
+    "results": {},
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": "INVALID_DF_LABEL"
+  },
+  "notes": "§5.3: FF=01 likewise skipped."
+}

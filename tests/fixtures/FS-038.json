@@ -1,0 +1,52 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-038",
+  "source_kind": "AI_GENERATED",
+  "title": "separator/mode hint conflict",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00;00",
+      "source_out": "00:00:01;00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 30,
+            "picture_frames": 30,
+            "duration_seconds": "1001/1000",
+            "cumulative_target_boundary": "30/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 30,
+        "total_duration_seconds": "1001/1000",
+        "final_target_boundary": "30/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [
+      "SEPARATOR_STYLE_MISMATCH"
+    ],
+    "error_code": null
+  },
+  "notes": "§5.5: mode hint NDF but labels use ';' -> SEPARATOR_STYLE_MISMATCH warning; declaration wins, 30 frames NDF."
+}

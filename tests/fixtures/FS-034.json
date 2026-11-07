@@ -1,0 +1,67 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-034",
+  "source_kind": "AI_GENERATED",
+  "title": "59.94 pair DF actual gap",
+  "declarations": {
+    "source_rate_hint": "60000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "60000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:59;29",
+      "source_out": "00:01:00;03"
+    }
+  ],
+  "continuity_assertions": [
+    {
+      "id": "A001",
+      "from_timecode": "00:00:59;29",
+      "to_timecode": "00:01:00;03",
+      "expected_picture_frame_step": 2
+    }
+  ],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "60000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "60000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 3598,
+            "source_out_picture_frame": 3602,
+            "picture_frames": 4,
+            "duration_seconds": "1001/15000",
+            "cumulative_target_boundary": "4/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 4,
+        "total_duration_seconds": "1001/15000",
+        "final_target_boundary": "4/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [
+      {
+        "id": "A001",
+        "hypothesis_id": "60000/1001|DF|HALF_OPEN",
+        "classification": "ACTUAL_FRAME_GAP",
+        "actual_picture_frame_step": 4,
+        "expected_picture_frame_step": 2,
+        "missing_picture_frames": 2,
+        "label_skip_labels": 2
+      }
+    ],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "Hand: to 00:01:00;03 = label 1801 = 3602 pictures; actual 4, expected 2 -> ACTUAL_FRAME_GAP, missing 2."
+}

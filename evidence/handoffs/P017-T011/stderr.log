@@ -1,0 +1,57 @@
+test_export_json_and_markdown_still_work (test_io.ApiExportScenarioTests.test_export_json_and_markdown_still_work) ... ok
+test_export_scenario_of_invalid_input_still_exports (test_io.ApiExportScenarioTests.test_export_scenario_of_invalid_input_still_exports) ... ok
+test_export_scenario_returns_original_document (test_io.ApiExportScenarioTests.test_export_scenario_returns_original_document) ... ok
+test_export_scenario_via_query_param (test_io.ApiExportScenarioTests.test_export_scenario_via_query_param) ... ok
+test_exported_scenario_reanalyzes_to_same_hash (test_io.ApiExportScenarioTests.test_exported_scenario_reanalyzes_to_same_hash) ... ok
+test_export_is_canonical_bytes (test_io.ExportAnalysisJsonTests.test_export_is_canonical_bytes) ... ok
+test_export_is_deterministic (test_io.ExportAnalysisJsonTests.test_export_is_deterministic) ... ok
+test_export_parses_back_to_analyze_result (test_io.ExportAnalysisJsonTests.test_export_parses_back_to_analyze_result) ... ok
+test_hand_recomputation_for_all_fixtures (test_io.ExportAnalysisJsonTests.test_hand_recomputation_for_all_fixtures) ... ok
+test_hash_recomputable_by_hand_with_hashlib (test_io.ExportAnalysisJsonTests.test_hash_recomputable_by_hand_with_hashlib) ... ok
+test_all_fixtures_round_trip_with_same_hash (test_io.ExportScenarioTests.test_all_fixtures_round_trip_with_same_hash) ... ok
+test_export_is_deterministic (test_io.ExportScenarioTests.test_export_is_deterministic) ... ok
+test_export_keeps_chinese_labels_literal (test_io.ExportScenarioTests.test_export_keeps_chinese_labels_literal) ... ok
+test_export_preserves_unconsumed_metadata (test_io.ExportScenarioTests.test_export_preserves_unconsumed_metadata) ... ok
+test_float_document_round_trips_and_hashes_the_same (test_io.ExportScenarioTests.test_float_document_round_trips_and_hashes_the_same) ... ok
+test_round_trip_preserves_run_hash (test_io.ExportScenarioTests.test_round_trip_preserves_run_hash) ... ok
+test_round_trip_reimports_to_same_document (test_io.ExportScenarioTests.test_round_trip_reimports_to_same_document) ... ok
+test_edit_list_is_not_an_analysis (test_io.LoadAnalysisTests.test_edit_list_is_not_an_analysis) ... ok
+test_exported_analysis_loads (test_io.LoadAnalysisTests.test_exported_analysis_loads) ... ok
+test_analysis_json_is_not_an_edit_list (test_io.LoadEditListTests.test_analysis_json_is_not_an_edit_list) ... ok
+test_bytes_input_loads (test_io.LoadEditListTests.test_bytes_input_loads) ... ok
+test_fixture_loads (test_io.LoadEditListTests.test_fixture_loads) ... ok
+test_invalid_json_rejected (test_io.LoadEditListTests.test_invalid_json_rejected) ... ok
+test_missing_schema_rejected (test_io.LoadEditListTests.test_missing_schema_rejected) ... ok
+test_non_object_rejected (test_io.LoadEditListTests.test_non_object_rejected) ... ok
+test_wrong_schema_rejected (test_io.LoadEditListTests.test_wrong_schema_rejected) ... ok
+test_invalid_json_rejected (test_io.ParseJsonTextTests.test_invalid_json_rejected) ... ok
+test_nan_and_infinity_rejected (test_io.ParseJsonTextTests.test_nan_and_infinity_rejected) ... ok
+test_non_text_input_rejected (test_io.ParseJsonTextTests.test_non_text_input_rejected) ... ok
+test_non_utf8_bytes_rejected (test_io.ParseJsonTextTests.test_non_utf8_bytes_rejected) ... ok
+test_valid_object_and_array (test_io.ParseJsonTextTests.test_valid_object_and_array) ... ok
+test_fs025_report_contains_every_hypothesis_result_row (test_io.RenderMarkdownTests.test_fs025_report_contains_every_hypothesis_result_row) ... ok
+test_fs025_report_contains_witness_hash_and_status (test_io.RenderMarkdownTests.test_fs025_report_contains_witness_hash_and_status) ... ok
+test_fs025_report_marks_off_grid_rows (test_io.RenderMarkdownTests.test_fs025_report_marks_off_grid_rows) ... ok
+test_fs031_report_contains_continuity_steps (test_io.RenderMarkdownTests.test_fs031_report_contains_continuity_steps) ... ok
+test_invalid_input_report_keeps_witness_section_and_error (test_io.RenderMarkdownTests.test_invalid_input_report_keeps_witness_section_and_error) ... ok
+test_render_uses_analysis_dict_only (test_io.RenderMarkdownTests.test_render_uses_analysis_dict_only) ... ok
+test_report_carries_recomputation_note (test_io.RenderMarkdownTests.test_report_carries_recomputation_note) ... ok
+test_report_is_deterministic (test_io.RenderMarkdownTests.test_report_is_deterministic) ... ok
+test_report_matches_fresh_analysis_field_by_field (test_io.RenderMarkdownTests.test_report_matches_fresh_analysis_field_by_field) ... ok
+test_unambiguous_report_keeps_witness_section (test_io.RenderMarkdownTests.test_unambiguous_report_keeps_witness_section) ... ok
+test_float_smuggled_into_analysis_fails (test_io.VerifyHashTests.test_float_smuggled_into_analysis_fails) ... ok
+test_genuine_analysis_verifies (test_io.VerifyHashTests.test_genuine_analysis_verifies) ... ok
+test_missing_run_hash_fails (test_io.VerifyHashTests.test_missing_run_hash_fails) ... ok
+test_non_dict_analysis_fails (test_io.VerifyHashTests.test_non_dict_analysis_fails) ... ok
+test_tampered_fraction_fails (test_io.VerifyHashTests.test_tampered_fraction_fails) ... ok
+test_tampered_run_hash_fails (test_io.VerifyHashTests.test_tampered_run_hash_fails) ... ok
+test_tampered_witness_fails (test_io.VerifyHashTests.test_tampered_witness_fails) ... ok
+test_verify_round_trip_on_exported_texts (test_io.VerifyHashTests.test_verify_round_trip_on_exported_texts) ... ok
+test_verify_round_trip_rejects_tampered_analysis (test_io.VerifyHashTests.test_verify_round_trip_rejects_tampered_analysis) ... ok
+test_verify_round_trip_rejects_unparsable_input (test_io.VerifyHashTests.test_verify_round_trip_rejects_unparsable_input) ... ok
+test_wrong_scenario_fails (test_io.VerifyHashTests.test_wrong_scenario_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 0.086s
+
+OK

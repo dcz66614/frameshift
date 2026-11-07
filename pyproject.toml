@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frameshift"
+version = "0.1.0-t001"
+description = "FrameShift (P017) — frame-level time semantics and drift forensics lab for AI-generated edit lists."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = []
+# Runtime: Python standard library ONLY. No third-party Python dependencies.
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools]
+package-dir = { "" = "src_py" }
+
+[tool.setuptools.packages.find]
+where = ["src_py"]
+include = ["frameshift*"]

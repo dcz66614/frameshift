@@ -1,0 +1,31 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-017",
+  "source_kind": "AI_GENERATED",
+  "title": "23.976 + DF rejected",
+  "declarations": {
+    "source_rate_hint": "24000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "00:00:01:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "NO_VALID_HYPOTHESIS",
+    "hypothesis_count": 0,
+    "hypothesis_ids": [],
+    "results": {},
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": "DECLARATION_CONFLICT"
+  },
+  "notes": "§4.3: no DF counting mode for this rate -> NO_VALID_HYPOTHESIS / DECLARATION_CONFLICT."
+}

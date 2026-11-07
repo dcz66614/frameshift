@@ -1,0 +1,36 @@
+# T004 执行过的命令（commands.txt）
+
+> 工作目录：`/home/hatch/workspace/p017-frameshift/`（另有标注除外）。
+> 全部命令均在本 Linux 云 VM 上实际执行；退出码见 `exit_codes.txt`，
+> 完整输出见 `stdout.log` / `stderr.log`（单元测试）与
+> `oracle-crosscheck.log` / `verify-fixtures.log`（交叉核对）。
+
+## 验收命令（任务包指定形式，按本 VM 实际可跑形式执行）
+
+```sh
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -p "test_intervals*.py" -v
+PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+```
+
+## Oracle 交叉核对与 S0 回归
+
+```sh
+cd web && npm run build:oracle
+PYTHONPATH=src_py python3 evidence/handoffs/P017-T004/oracle-crosscheck.py
+PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle
+```
+
+## 辅助核对（执行过程命令，结果见 HANDOFF.md）
+
+```sh
+git log --oneline -5
+git status --short
+PYTHONPATH=src_py python3 -c "<Fraction 手算核对 IV fixture 期望值>"
+```
+
+## 未执行的命令
+
+- 未向 Drive 或 GitHub 上传任何东西（任务明确禁止）。
+- 未对外发送任何消息；未启动 T005。
+- 未联网；未读取真实视频；产品运行时 0 模型调用（本卡只写代码与测试，
+  未使用 Copilot CLI 辅助起草——实现量小，直接手写并以测试与 Oracle 核对）。

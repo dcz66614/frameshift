@@ -1,0 +1,34 @@
+{
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "description": "FrameShift (P017) web UI — React/TypeScript interactive UI (T010), JSON import/export + Markdown report (T011), API-driven only; never computes timecode or frames itself.",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "name": "frameshift-web",
+  "private": true,
+  "scripts": {
+    "build": "tsc -b && vite build",
+    "build:oracle": "tsc oracle/rational.ts oracle/timecodeOracle.ts oracle/cli.ts oracle/node-shims.d.ts --module nodenext --target es2022 --moduleResolution nodenext --outDir oracle/dist --skipLibCheck --strict",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:oracle": "vitest run --config vitest.oracle.config.ts",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "type": "module",
+  "version": "0.3.0-t011"
+}

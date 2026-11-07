@@ -1,0 +1,67 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-035",
+  "source_kind": "AI_GENERATED",
+  "title": "NDF contiguous labels",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:10",
+      "source_out": "00:00:00:11"
+    }
+  ],
+  "continuity_assertions": [
+    {
+      "id": "A001",
+      "from_timecode": "00:00:00:10",
+      "to_timecode": "00:00:00:11",
+      "expected_picture_frame_step": 1
+    }
+  ],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 10,
+            "source_out_picture_frame": 11,
+            "picture_frames": 1,
+            "duration_seconds": "1001/30000",
+            "cumulative_target_boundary": "1/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 1,
+        "total_duration_seconds": "1001/30000",
+        "final_target_boundary": "1/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [
+      {
+        "id": "A001",
+        "hypothesis_id": "30000/1001|NDF|HALF_OPEN",
+        "classification": "CONTIGUOUS",
+        "actual_picture_frame_step": 1,
+        "expected_picture_frame_step": 1,
+        "missing_picture_frames": 0,
+        "label_skip_labels": 0
+      }
+    ],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§5.7: actual 1 == expected 1, no label skip -> CONTIGUOUS."
+}

@@ -1,0 +1,39 @@
+=== GET /api/health ===
+{"analysis_schema":"frameshift.analysis/v1","api_version":"frameshift.api/v1","canonical_version":"frameshift.canonical/v1","edit_list_schema":"frameshift.edit-list/v1","model_calls":0,"offline":true,"project_id":"P017","spec_version":"1.0.0","status":"ok","user_value_status":"USER_VALUE_NOT_MEASURED"}
+HTTP:200
+=== GET /api/rates (head) ===
+{"legal_combinations":[{"mode":"NDF","rate":"24/1"},{"mode":"NDF","rate":"24000/1001"},{"mode":"NDF","rate":"25/1"},{"mode":"DF","rate":"30000/1001"},{"mode":"NDF","rate":"30000/1001"},{"mode":"DF","rate":"60000/1001"},{"mode":"NDF","rate":"60000/1001"}],"rates":[{"allowed_modes":["NDF"],"display_name":"23.976","drop_count":0,"nominal_label_rate":24,"picture_rate":"24000/1001","pictures_per_label"
+=== GET / (static) ===
+HTTP:200 type:text/html; charset=utf-8
+=== POST /api/validate FS-025 ===
+{"error_code":null,"hypothesis_count":7,"run_hash":"sha256:bd341e0b956b2faf672220410251cef3caed299c9c91b63d8f7ca26352470d8c","scenario_id":"FS-025","schema":"frameshift.analysis/v1","segment_count":1,"status":"AMBIGUOUS","user_value_status":"USER_VALUE_NOT_MEASURED","valid":true,"warnings":[]}
+HTTP:200
+=== POST /api/analyze FS-025 (head) ===
+{"continuity_findings":[],"error_code":null,"excluded_hypotheses":[],"hypothesis_count":7,"results":{"24/1|NDF|HALF_OPEN":{"final_target_boundary":"86400000/1001","segments":[{"cumulative_target_boundary":"86400000/1001","duration_seconds":"3600/1","id":"C001","off_grid":true,"picture_frames":86400,"source_in_picture_frame":0,"source_out_picture_frame":86400}],"total_duration_seconds":"3600/1","total_picture_frames":86400},"24000/1001|NDF|HALF_OPEN":{"final_target_boundary":"86400/1","segments":
+=== POST /api/export markdown ===
+# FrameShift 分析报告
+
+场景：FS-025
+状态：AMBIGUOUS
+用户价值状态：USER_VALUE_NOT_MEASURED
+合法假设数：7
+剪辑段数：1
+运行哈希：sha256:bd341e0b956b2faf672220410251cef3caed299c9c91b63d8f7ca26352470d8c
+
+## 合法假设
+
+- `24/1|NDF|HALF_OPEN`（速率 24/1，模式 NDF，端点 HALF_OPEN）
+- `24000/1001|NDF|HALF_OPEN`（速率 24000/1001，模式 NDF，端点 HALF_OPEN）
+- `25/1|NDF|HALF_OPEN`（速率 25/1，模式 NDF，端点 HALF_OPEN）
+- `30000/1001|DF|HALF_OPEN`（速率 30000/1001，模式 DF，端点 HALF_OPEN）
+- `30000/1001|NDF|HALF_OPEN`（速率 30000/1001，模式 NDF，端点 HALF_OPEN）
+- `60000/1001|DF|HALF_OPEN`（速率 60000/1001，模式 DF，端点 HALF_OPEN）
+- `60000/1001|NDF|HALF_OPEN`（速率 60000/1001，模式 NDF，端点 HALF_OPEN）
+
+## 最短漂移见证
+=== hostile Host header ===
+{"error":{"code":"FORBIDDEN_HOST","message":"non-loopback Host rejected: 'evil.example'"}}
+HTTP:403
+=== hostile Origin ===
+{"error":{"code":"FORBIDDEN_ORIGIN","message":"non-loopback Origin rejected: 'http://evil.example'"}}
+HTTP:403

@@ -1,0 +1,4 @@
+test_hypotheses: 0
+test_all: 0
+oracle_crosscheck: 0
+verify_fixtures: 0

@@ -1,0 +1,5 @@
+test_canonical: 0
+full_regression: 0
+verify_fixtures: 0
+repeat_hash: 0
+repeat_hash_python: 0

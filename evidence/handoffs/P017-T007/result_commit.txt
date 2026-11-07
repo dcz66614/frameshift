@@ -1,0 +1,3 @@
+393c763a2d5b236b550387b36196b741397e8ec1
+# T007 work commit (see git log; this file's commit is the packing commit below)
+# packing commit: T007: record result commit hash

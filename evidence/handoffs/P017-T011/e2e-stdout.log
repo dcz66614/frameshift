@@ -1,0 +1,11 @@
+
+> frameshift-web@0.3.0-t011 test:e2e
+> playwright test --grep export
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 tests/e2e/export.e2e.ts:34:3 › export › export JSON/Markdown/scenario, re-import and verify the hash (1.6s)
+  ✓  2 tests/e2e/export.e2e.ts:143:3 › export › export invalid file import is rejected with a message (602ms)
+
+  2 passed (3.8s)

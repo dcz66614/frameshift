@@ -1,0 +1,77 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-027",
+  "source_kind": "AI_GENERATED",
+  "title": "endpoint UNKNOWN, in=100 out=150",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "UNKNOWN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:03:10",
+      "source_out": "00:00:05:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "AMBIGUOUS",
+    "hypothesis_count": 2,
+    "hypothesis_ids": [
+      "30000/1001|NDF|CLOSED",
+      "30000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|NDF|CLOSED": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 100,
+            "source_out_picture_frame": 150,
+            "picture_frames": 51,
+            "duration_seconds": "17017/10000",
+            "cumulative_target_boundary": "51/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 51,
+        "total_duration_seconds": "17017/10000",
+        "final_target_boundary": "51/1"
+      },
+      "30000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 100,
+            "source_out_picture_frame": 150,
+            "picture_frames": 50,
+            "duration_seconds": "1001/600",
+            "cumulative_target_boundary": "50/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 50,
+        "total_duration_seconds": "1001/600",
+        "final_target_boundary": "50/1"
+      }
+    },
+    "shortest_witness": {
+      "prefix_segment_count": 1,
+      "segment_id": "C001",
+      "hypothesis_a": "30000/1001|NDF|CLOSED",
+      "hypothesis_b": "30000/1001|NDF|HALF_OPEN",
+      "timeline_boundary_a": "51/1",
+      "timeline_boundary_b": "50/1",
+      "delta_target_frames": "1/1",
+      "first_different_picture_frame": 50,
+      "subframe_boundary_divergence": false
+    },
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§7.4: CLOSED 51 vs HALF_OPEN 50 -> AMBIGUOUS; witness delta 1, first different 50."
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-005",
+  "source_kind": "AI_GENERATED",
+  "title": "29.97 DF one-second boundary crossing minute 1",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "00:01:00:02"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "30000/1001|DF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 1800,
+            "picture_frames": 1800,
+            "duration_seconds": "3003/50",
+            "cumulative_target_boundary": "1800/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 1800,
+        "total_duration_seconds": "3003/50",
+        "final_target_boundary": "1800/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "Hand: out nominal (60*30)+2=1802, skipped 2*(1-0)=2 -> label 1800, 1800 frames, 1800*1001/30000=3003/50 s."
+}

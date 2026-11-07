@@ -1,0 +1,9 @@
+# P017-T012 acceptance commands (all run by hand in this VM; exit codes in exit_codes.txt).
+# Working directory: /home/hatch/workspace/p017-frameshift (web commands inside web/).
+1: PYTHONPATH=src_py python3 -m unittest discover -s tests/python -v
+2: cd web && npm run typecheck && npm run test && npm run build && npm run test:e2e
+3: PYTHONPATH=src_py python3 -m frameshift verify-fixtures --oracle web/oracle
+4: PYTHONPATH=src_py python3 -m frameshift repeat-hash --fixture-set tests/fixtures --runs 100
+5: PYTHONPATH=src_py python3 evidence/handoffs/P017-T012/bench-performance.py
+6: PYTHONPATH=src_py python3 evidence/handoffs/P017-T012/audit-file-access.py
+7: (extra, not in the task's acceptance list) cd web && npm run test:oracle

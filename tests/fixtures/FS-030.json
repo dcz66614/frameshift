@@ -1,0 +1,67 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-030",
+  "source_kind": "AI_GENERATED",
+  "title": "59.94 pair odd picture-frame step",
+  "declarations": {
+    "source_rate_hint": "60000/1001",
+    "timecode_mode_hint": "NDF",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "60000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "00:00:01:00"
+    }
+  ],
+  "continuity_assertions": [
+    {
+      "id": "A001",
+      "from_timecode": "00:00:00:00",
+      "to_timecode": "00:00:00:01",
+      "expected_picture_frame_step": 1
+    }
+  ],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "60000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "60000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 60,
+            "picture_frames": 60,
+            "duration_seconds": "1001/1000",
+            "cumulative_target_boundary": "60/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 60,
+        "total_duration_seconds": "1001/1000",
+        "final_target_boundary": "60/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [
+      {
+        "id": "A001",
+        "hypothesis_id": "60000/1001|NDF|HALF_OPEN",
+        "classification": "RESOLUTION_INSUFFICIENT",
+        "actual_picture_frame_step": 2,
+        "expected_picture_frame_step": 1,
+        "missing_picture_frames": null,
+        "label_skip_labels": 0
+      }
+    ],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "§4.2/§5.7: expected step 1 is odd and cannot be expressed at pair resolution -> RESOLUTION_INSUFFICIENT (actual pair step is 2)."
+}

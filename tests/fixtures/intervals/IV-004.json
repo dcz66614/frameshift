@@ -1,0 +1,50 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "IV-004",
+  "source_kind": "AI_GENERATED",
+  "title": "59.94 pair DF CLOSED across minute boundary",
+  "declarations": {
+    "source_rate_hint": "60000/1001",
+    "timecode_mode_hint": "DF",
+    "interval_convention_hint": "CLOSED",
+    "target_timeline_rate": "60000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:59;29",
+      "source_out": "00:01:00;02"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "UNAMBIGUOUS_WITHIN_MODEL",
+    "hypothesis_count": 1,
+    "hypothesis_ids": [
+      "60000/1001|DF|CLOSED"
+    ],
+    "results": {
+      "60000/1001|DF|CLOSED": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 3598,
+            "source_out_picture_frame": 3600,
+            "picture_frames": 4,
+            "duration_seconds": "1001/15000",
+            "cumulative_target_boundary": "4/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 4,
+        "total_duration_seconds": "1001/15000",
+        "final_target_boundary": "4/1"
+      }
+    },
+    "shortest_witness": null,
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "\u00a74.4/\u00a75.7: DF label skip only; CLOSED 2 address units x 2 = 4 picture frames."
+}

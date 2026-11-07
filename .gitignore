@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo
+.DS_Store
+web/oracle/dist/
+web/test-results/

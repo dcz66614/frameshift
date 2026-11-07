@@ -1,0 +1,100 @@
+{
+  "schema": "frameshift.edit-list/v1",
+  "id": "FS-028",
+  "source_kind": "AI_GENERATED",
+  "title": "two segments, cumulative drift, first difference at segment 2",
+  "declarations": {
+    "source_rate_hint": "30000/1001",
+    "timecode_mode_hint": "UNKNOWN",
+    "interval_convention_hint": "HALF_OPEN",
+    "target_timeline_rate": "30000/1001"
+  },
+  "segments": [
+    {
+      "id": "C001",
+      "source_in": "00:00:00:00",
+      "source_out": "00:00:30:00"
+    },
+    {
+      "id": "C002",
+      "source_in": "00:00:30:00",
+      "source_out": "00:01:30:00"
+    }
+  ],
+  "continuity_assertions": [],
+  "expected": {
+    "status": "AMBIGUOUS",
+    "hypothesis_count": 2,
+    "hypothesis_ids": [
+      "30000/1001|DF|HALF_OPEN",
+      "30000/1001|NDF|HALF_OPEN"
+    ],
+    "results": {
+      "30000/1001|DF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 900,
+            "picture_frames": 900,
+            "duration_seconds": "3003/100",
+            "cumulative_target_boundary": "900/1",
+            "off_grid": false
+          },
+          {
+            "id": "C002",
+            "source_in_picture_frame": 900,
+            "source_out_picture_frame": 2698,
+            "picture_frames": 1798,
+            "duration_seconds": "899899/15000",
+            "cumulative_target_boundary": "2698/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 2698,
+        "total_duration_seconds": "1350349/15000",
+        "final_target_boundary": "2698/1"
+      },
+      "30000/1001|NDF|HALF_OPEN": {
+        "segments": [
+          {
+            "id": "C001",
+            "source_in_picture_frame": 0,
+            "source_out_picture_frame": 900,
+            "picture_frames": 900,
+            "duration_seconds": "3003/100",
+            "cumulative_target_boundary": "900/1",
+            "off_grid": false
+          },
+          {
+            "id": "C002",
+            "source_in_picture_frame": 900,
+            "source_out_picture_frame": 2700,
+            "picture_frames": 1800,
+            "duration_seconds": "3003/50",
+            "cumulative_target_boundary": "2700/1",
+            "off_grid": false
+          }
+        ],
+        "total_picture_frames": 2700,
+        "total_duration_seconds": "9009/100",
+        "final_target_boundary": "2700/1"
+      }
+    },
+    "shortest_witness": {
+      "prefix_segment_count": 2,
+      "segment_id": "C002",
+      "hypothesis_a": "30000/1001|DF|HALF_OPEN",
+      "hypothesis_b": "30000/1001|NDF|HALF_OPEN",
+      "timeline_boundary_a": "2698/1",
+      "timeline_boundary_b": "2700/1",
+      "delta_target_frames": "2/1",
+      "first_different_picture_frame": 2698,
+      "subframe_boundary_divergence": false
+    },
+    "continuity_findings": [],
+    "warnings": [],
+    "error_code": null
+  },
+  "notes": "Hand: seg1 00:00:00:00->00:00:30:00 = 900 fr under both; seg2 crosses minute 1: NDF 1800, DF 1798; cumulative 2700 vs 2698."
+}
